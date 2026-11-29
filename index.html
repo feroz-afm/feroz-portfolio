@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <script defer src="fontawesome.min.js"></script>
+<script defer src="about-card.js"></script>
 <style>
 :root{
   --bg:#f2f8f4; --bg2:#e8f1ec; --card:#ffffff; --card2:#f3f8f5; --line:#d6e3db;
@@ -510,6 +511,17 @@ section.seen::before{transform:scaleX(1)}
 @media (max-width:760px){.abn{grid-template-columns:1fr;padding:14px}.abn-photo{order:-1;width:min(230px,68%);margin:0 auto}.abn pre{padding-left:0}.abn .ln{width:2em;padding-right:.8em}}
 @media (max-width:430px){.abn pre{font-size:.7rem}}
 @media (prefers-reduced-motion:reduce){.abn .caret{animation:none}.abn-photo{transform:none!important;transition:none}.abn-chip{transition:none}}
+.abn-contact{display:flex;flex-wrap:wrap;gap:10px}
+.abn-chip{position:relative;display:inline-flex;align-items:center;max-width:100%;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 4px 0 var(--sh);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.abn-chip:hover,.abn-chip:focus-within{transform:translateY(-2px);border-color:rgba(var(--ar),.55);box-shadow:0 6px 0 var(--sh)}
+.abn-chip a{display:inline-flex;align-items:center;gap:10px;min-width:0;padding:9px 6px 9px 10px;color:var(--text);font-weight:600;font-size:.92rem;text-decoration:none}
+.abn-val{overflow-wrap:anywhere}
+.abn-ic{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-size:.8rem}
+.abn-copy{align-self:stretch;border:0;border-left:1px solid var(--line);margin-left:6px;padding:0 12px;border-radius:0 14px 14px 0;background:transparent;color:var(--dim);font-size:.85rem;cursor:pointer;transition:color .2s ease,background .2s ease}
+.abn-copy:hover{color:var(--accent-text);background:var(--chip)}
+.abn-copy::after{content:attr(data-tip);position:absolute;right:6px;bottom:calc(100% + 8px);padding:6px 10px;border-radius:8px;background:var(--text);color:#fff;font:600 .72rem/1 Inter,system-ui,sans-serif;white-space:nowrap;opacity:0;transform:translateY(4px);transition:opacity .18s ease,transform .18s ease;pointer-events:none}
+.abn-copy.done::after{opacity:1;transform:none}
+@media (max-width:480px){.abn-contact{flex-direction:column}.abn-chip{width:100%}.abn-chip a{flex:1}}
 </style>
 </head>
 <body>
