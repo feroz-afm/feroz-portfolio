@@ -17,8 +17,8 @@
   --ok:#22c55e; --radius:16px;
   /* colours the rest of the CSS reads, so a palette change only touches this block */
   --ar:34,211,238; --ar2:139,92,246; --ar3:148,197,255; --bgr:8,13,24;
-  --accent-light:#67e8f9; --accent-text:#a5f3fc; --accent2-text:#c4b5fd;
-  --chip:#0f1424; --fb:var(--fb); --line2:var(--line2); --sh:var(--sh); --sh2:var(--sh2); --frame-bg:var(--frame-bg);
+  --accent-light:#67e8f9; --accent-text:var(--accent-text); --accent2-text:var(--accent2-text);
+  --chip:var(--chip); --fb:var(--fb); --line2:var(--line2); --sh:var(--sh); --sh2:var(--sh2); --frame-bg:var(--frame-bg);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -169,9 +169,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(var(--bgr),.8
 .proj-tag{font-size:.72rem;font-weight:700;color:var(--accent);letter-spacing:.12em;text-transform:uppercase}
 .proj h3{font-size:1.15rem;margin:6px 0 10px}
 .proj p{color:var(--muted);font-size:.92rem;flex:1}
-.metric{margin-top:12px;padding:10px 12px;border-radius:10px;background:rgba(var(--ar2),.1);border:1px solid rgba(var(--ar2),.25);font-size:.82rem;color:#c4b5fd}
+.metric{margin-top:12px;padding:10px 12px;border-radius:10px;background:rgba(var(--ar2),.1);border:1px solid rgba(var(--ar2),.25);font-size:.82rem;color:var(--accent2-text)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 16px}
-.tags span{font-size:.74rem;padding:4px 10px;border-radius:999px;background:#0f1424;border:1px solid var(--line);color:var(--muted)}
+.tags span{font-size:.74rem;padding:4px 10px;border-radius:999px;background:var(--chip);border:1px solid var(--line);color:var(--muted)}
 .proj-links{display:flex;gap:10px;flex-wrap:wrap}
 .lead-badge{position:absolute;top:12px;right:12px;z-index:1;font-size:.72rem;font-weight:700;padding:5px 10px;border-radius:999px;background:rgba(var(--bgr),.75);border:1px solid rgba(255,255,255,.2)}
 
@@ -198,7 +198,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(var(--bgr),.8
 .demo-media.has-thumb{background-size:cover;background-position:center;place-items:end end;padding:16px}
 .demo-media.has-thumb .play{width:56px;height:56px;font-size:1.2rem;box-shadow:0 4px 0 var(--accent-dark),0 12px 26px rgba(0,0,0,.5)}
 .demo-media.has-thumb::after{background:linear-gradient(180deg,rgba(var(--bgr),.05) 40%,rgba(var(--bgr),.6))}
-.play{position:relative;z-index:1;width:74px;height:74px;border-radius:50%;display:grid;place-items:center;font-size:1.6rem;color:var(--ink);background:linear-gradient(180deg,#a5f3fc,var(--accent));box-shadow:0 6px 0 var(--accent-dark),0 16px 34px rgba(0,0,0,.45);transition:transform .15s}
+.play{position:relative;z-index:1;width:74px;height:74px;border-radius:50%;display:grid;place-items:center;font-size:1.6rem;color:var(--ink);background:linear-gradient(180deg,var(--accent-text),var(--accent));box-shadow:0 6px 0 var(--accent-dark),0 16px 34px rgba(0,0,0,.45);transition:transform .15s}
 .demo:hover .play{transform:translateY(-3px) scale(1.05)}
 .demo-media .bb{position:absolute;inset:18% 26%;border:2px solid rgba(165,243,252,.8);border-radius:6px;z-index:1}
 .demo-media .bb b{position:absolute;top:-24px;left:-2px;background:var(--accent);color:var(--ink);font:700 .7rem/1 Inter,sans-serif;padding:5px 8px;border-radius:5px 5px 5px 0}
@@ -227,7 +227,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(var(--bgr),.8
 .cert .cert-img:hover img{transform:scale(1.03)}
 .cert .learn{color:var(--muted);font-size:.88rem}
 .cert .learn b{color:#fff}
-.cert .badge{align-self:flex-start;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:linear-gradient(180deg,#a5f3fc,var(--accent));padding:4px 9px;border-radius:99px}
+.cert .badge{align-self:flex-start;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:linear-gradient(180deg,var(--accent-text),var(--accent));padding:4px 9px;border-radius:99px}
 @media(min-width:981px){.cert.star{display:grid;grid-template-columns:1.15fr 1fr;column-gap:24px;row-gap:10px;align-content:start}
 .cert.star .cert-img{grid-column:1;grid-row:1/9;align-self:start}
 .cert.star>*:not(.cert-img){grid-column:2}
@@ -246,7 +246,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(var(--bgr),.8
 .vlink{color:#67e8f9;font-weight:600;font-size:.86rem;display:inline-flex;gap:6px;align-items:center;margin-top:auto}
 .vlink:hover{color:#fff}
 .small-certs{margin-top:22px;color:var(--muted);font-size:.92rem;text-align:center}
-.small-certs a{color:#c4b5fd;border-bottom:1px dashed #6d4fd6}
+.small-certs a{color:var(--accent2-text);border-bottom:1px dashed var(--accent2)}
 
 /* timeline */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:36px}
@@ -308,7 +308,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(var(--bgr),.8
 .soc:hover{transform:translateY(-3px);box-shadow:0 8px 0 var(--sh);color:var(--accent)}
 .soc:active{transform:translateY(4px);box-shadow:0 1px 0 var(--sh)}
 form label{display:block;font-size:.85rem;color:var(--muted);margin:0 0 6px}
-form input,form textarea{width:100%;padding:13px 15px;border-radius:12px;border:1px solid var(--line2);background:#0f1424;color:var(--text);font-family:inherit;font-size:.95rem;margin-bottom:16px;outline:none;transition:border-color .2s}
+form input,form textarea{width:100%;padding:13px 15px;border-radius:12px;border:1px solid var(--line2);background:var(--chip);color:var(--text);font-family:inherit;font-size:.95rem;margin-bottom:16px;outline:none;transition:border-color .2s}
 form input:focus,form textarea:focus{border-color:var(--accent)}
 form textarea{min-height:130px;resize:vertical}
 .note{font-size:.86rem;color:var(--muted);margin-top:14px;min-height:1.2em}
