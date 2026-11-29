@@ -1,0 +1,54 @@
+# Code charai site edit korar guide
+
+Site-er shob content ekhon `data/` folder-er JSON file-e ache. Tumi form diye edit korte parbe, kono code lagbe na.
+
+## Ekbar setup (5 minute)
+
+1. https://pagescms.org e jao, **Sign in with GitHub** koro.
+2. Pages CMS jodi GitHub app install korte bole, `feroz-afm/feroz-portfolio` repo-ta select kore install koro.
+3. Repo-te click koro, branch hishebe **main** nao.
+4. Left menu-te ei section gulo dekhbe: Contact and links, Kaggle numbers, Skills, Projects, Demo videos, Certificates, Education, Leadership, Achievements, About and research.
+
+## Notun certificate add
+
+1. **Certificates** kholo, **Add an entry** chap.
+2. Title, Issued by, Date, What I learned likho.
+3. **Certificate image** field-e chobi upload koro (JPG, 300 KB-er niche hole site fast thake).
+4. Coursera certificate hole **Coursera verification id** dao. Onno certificate hole **Link text** ar **Link address** dao.
+5. ML, Deep Learning ba Computer Vision page-e dekhate chaile **Also show on these pages**-e `ml`, `dl` ba `cv` likho.
+6. **Save** chap. Ei save-ta GitHub-e tomar nijer commit hoye jabe, ar proy 1 minute-e Vercel live site update kore dibe.
+
+## Achievement, Leadership ba Education-e notun card
+
+**Achievements** (ba Leadership, Education) kholo, **Add an entry** chap, tarpor:
+
+- **Date text**: jemon `Nov 2026 · Runner-Up`.
+- **Title** ar **Text** likho.
+- **Gold style** on korle award-er sonali rong hobe.
+- **Bullet points**-e ek ekta kore point dao.
+- **Photos**-e **Add an entry** diye chobi upload koro, ar ekta chhoto description likho. Chobi tap korle boro hoye khole.
+- **Buttons**-e certificate-er chobi dile "viewer" khole, **Link** dile web page khole.
+
+Notun entry list-er niche jora hoy. Order bodlate entry-ta drag kore ghorao.
+
+## Text-e bold ar Kaggle number
+
+- `**ei rokom**` likhle bold hoy.
+- About paragraph-e `{kaggle.rank}`, `{kaggle.total}`, `{kaggle.notebooks}`, `{kaggle.datasets}`, `{kaggle.competitions}` likhle **Kaggle numbers** section-er number boshe jay. Kaggle-er number bodlale shudhu oi ek jaygay bodlaw.
+
+## Skills ar Projects
+
+- Skill-er **Groups**: `core` dile Core Skills-e ashe; `lang`, `dl`, `cv`, `ml`, `agent`, `data`, `ops`, `robo`, `lead`, `remote` filter-er jonno.
+- Project-er **Groups**: `featured`, `cv`, `dl`, `ml`, `ai`, `sw`.
+
+## Pages CMS chhara edit
+
+GitHub-e `data/` folder-e jao, file kholo, pencil icon chap, edit koro, **Commit changes**. Save-er age `node tools/check-data.js` chalale (computer-e Node.js thakle) bhul dhora porbe: file-er JSON thik ache kina ar shob chobi ache kina.
+
+## Ja ekhono form-e nei
+
+Hero-r "Open to AI/ML..." line, section-er heading, menu-r nam, ar CV-er PDF file. CV bodlate GitHub-e `Md_Feroz_Ahmed_CV.pdf` same nam-e upload koro.
+
+## Kono jinish bhenge gele
+
+Site-e "Some content could not be loaded" dekhale kono JSON file-e bhul ache (jemon ekta comma bad porse). Pages CMS-e abar save koro, ba GitHub-er History theke ager version-e fire jao.
