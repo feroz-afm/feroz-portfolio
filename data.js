@@ -4,11 +4,6 @@
    the quotes, save, and re-upload. You do not need to touch index.html.
    ===================================================================== */
 
-/* ---------- Kaggle numbers ----------
-   Kaggle has no public feed, so update these numbers by hand when your profile changes.
-   Every place on the site that shows them reads from here. */
-const KAGGLE = { rank: 469, total: "57,237", best: 433, notebooks: 56, medals: 22, datasets: 24, upvotes: 745, competitions: 13, updated: "November 2026" };
-
 /* ---------- Demo videos ----------
    title / desc: what the demo shows. url: the LinkedIn (or YouTube) post.
    video: optional — put an .mp4 file in the folder and write its name here
@@ -55,77 +50,6 @@ const CERTS = [
     learned:"The structure of a web page in HTML." },
   { group:"other", key:"leeds-online", icon:"fa-solid fa-graduation-cap", org:"University of Leeds", t:"Training and Learning Online", date:"October 2024", verify:"4IT05EECO4JJ",
     learned:"Learning and teaching effectively online." },
-];
-
-/* ---------- 3. Skills ----------
-   Format: ["Name", "icon", "categories", "small note (optional)"]
-   Categories (space separated): core lang dl cv ml agent data ops remote robo lead
-   "core" puts the skill in the first "Core Skills" view. */
-const SKILLS = [
-  ["Python","fa-brands fa-python","core lang"],
-  ["C++","fa-solid fa-code","lang"],
-  ["C","fa-solid fa-terminal","lang"],
-  ["Java","fa-brands fa-java","lang"],
-  ["SQL","fa-solid fa-database","lang data"],
-  ["Deep Learning","fa-solid fa-brain","core dl"],
-  ["PyTorch","fa-solid fa-fire","core dl"],
-  ["TensorFlow","fa-solid fa-cube","core dl"],
-  ["Keras","fa-solid fa-layer-group","dl"],
-  ["CNNs","fa-solid fa-table-cells","dl"],
-  ["Transfer Learning","fa-solid fa-right-left","dl","EfficientNet, ResNet, VGG"],
-  ["Transformers","fa-solid fa-shuffle","dl agent"],
-  ["Computer Vision","fa-solid fa-eye","core cv"],
-  ["OpenCV","fa-solid fa-camera","core cv"],
-  ["YOLO","fa-solid fa-crosshairs","core cv","v8, v9, 11, 26"],
-  ["Object Tracking","fa-solid fa-location-crosshairs","cv","ByteTrack, SORT"],
-  ["Face Recognition","fa-solid fa-face-smile","cv","YuNet, SFace"],
-  ["Pose Estimation","fa-solid fa-person-running","cv"],
-  ["Segmentation","fa-solid fa-object-group","cv"],
-  ["OCR","fa-solid fa-font","cv"],
-  ["MediaPipe","fa-solid fa-hand","cv"],
-  ["Roboflow","fa-solid fa-tags","cv","dataset labelling"],
-  ["Albumentations","fa-solid fa-wand-magic","cv dl","augmentation"],
-  ["Machine Learning","fa-solid fa-robot","core ml"],
-  ["scikit-learn","fa-solid fa-diagram-project","ml"],
-  ["XGBoost","fa-solid fa-tree","ml"],
-  ["LightGBM","fa-solid fa-bolt","ml"],
-  ["CatBoost","fa-solid fa-cat","ml"],
-  ["H2O","fa-solid fa-droplet","ml"],
-  ["AI Agents","fa-solid fa-user-astronaut","core agent","tool use, function calling"],
-  ["Gemini API","fa-solid fa-gem","agent"],
-  ["LangChain","fa-solid fa-link","agent"],
-  ["Hugging Face","fa-solid fa-face-grin-stars","agent dl"],
-  ["Generative AI","fa-solid fa-wand-magic-sparkles","core agent"],
-  ["NumPy","fa-solid fa-hashtag","data"],
-  ["Pandas","fa-solid fa-table","data"],
-  ["Polars","fa-solid fa-snowflake","data"],
-  ["Matplotlib & Seaborn","fa-solid fa-chart-line","data"],
-  ["EDA","fa-solid fa-magnifying-glass-chart","data ml"],
-  ["Kaggle","fa-brands fa-kaggle","core data"],
-  ["FastAPI","fa-solid fa-gauge-high","ops"],
-  ["Flask","fa-solid fa-flask","ops"],
-  ["Streamlit & Gradio","fa-solid fa-display","ops","model demos"],
-  ["Docker","fa-brands fa-docker","core ops"],
-  ["MLflow & W&B","fa-solid fa-flask-vial","ops","experiment tracking"],
-  ["Supabase","fa-solid fa-server","ops"],
-  ["React & Next.js","fa-brands fa-react","ops"],
-  ["Git & GitHub","fa-brands fa-git-alt","core ops remote"],
-  ["Linux","fa-brands fa-linux","core ops remote"],
-  ["Jupyter & Colab","fa-solid fa-book-open","ops remote","GPU training"],
-  ["English communication","fa-solid fa-comments","remote"],
-  ["Documentation","fa-solid fa-file-lines","remote","README, notebooks"],
-  ["Team leadership","fa-solid fa-people-group","remote lead","Club GS, Blood AID Joint GS, team leader"],
-  ["Async collaboration","fa-solid fa-clock","remote","GitHub teams, UTC+6"],
-  ["Event & program management","fa-solid fa-calendar-check","lead","olympiads, hackathons"],
-  ["Volunteer coordination","fa-solid fa-hands-holding-circle","lead","PUB Blood AID, BDOAA"],
-  ["Public communication","fa-solid fa-bullhorn","lead","campus ambassador"],
-  ["Outreach & promotion","fa-solid fa-share-nodes","lead","student campaigns"],
-  ["Budgeting","fa-solid fa-coins","lead","IEEE PUB Treasurer, 2025 onward"],
-  ["Arduino","fa-solid fa-microchip","robo","UNO, Nano, Arduino IDE"],
-  ["Embedded C/C++","fa-solid fa-code","robo lang"],
-  ["Motor control","fa-solid fa-gears","robo","L298N, PWM"],
-  ["IR sensors","fa-solid fa-wave-square","robo","line detection"],
-  ["Circuit prototyping","fa-solid fa-plug","robo","breadboard, wiring"],
 ];
 
 /* ---------- 4. Projects ----------

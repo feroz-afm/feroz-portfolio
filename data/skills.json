@@ -1,0 +1,496 @@
+[
+  {
+    "name": "Python",
+    "icon": "fa-brands fa-python",
+    "groups": [
+      "core",
+      "lang"
+    ]
+  },
+  {
+    "name": "C++",
+    "icon": "fa-solid fa-code",
+    "groups": [
+      "lang"
+    ]
+  },
+  {
+    "name": "C",
+    "icon": "fa-solid fa-terminal",
+    "groups": [
+      "lang"
+    ]
+  },
+  {
+    "name": "Java",
+    "icon": "fa-brands fa-java",
+    "groups": [
+      "lang"
+    ]
+  },
+  {
+    "name": "SQL",
+    "icon": "fa-solid fa-database",
+    "groups": [
+      "lang",
+      "data"
+    ]
+  },
+  {
+    "name": "Deep Learning",
+    "icon": "fa-solid fa-brain",
+    "groups": [
+      "core",
+      "dl"
+    ]
+  },
+  {
+    "name": "PyTorch",
+    "icon": "fa-solid fa-fire",
+    "groups": [
+      "core",
+      "dl"
+    ]
+  },
+  {
+    "name": "TensorFlow",
+    "icon": "fa-solid fa-cube",
+    "groups": [
+      "core",
+      "dl"
+    ]
+  },
+  {
+    "name": "Keras",
+    "icon": "fa-solid fa-layer-group",
+    "groups": [
+      "dl"
+    ]
+  },
+  {
+    "name": "CNNs",
+    "icon": "fa-solid fa-table-cells",
+    "groups": [
+      "dl"
+    ]
+  },
+  {
+    "name": "Transfer Learning",
+    "icon": "fa-solid fa-right-left",
+    "groups": [
+      "dl"
+    ],
+    "note": "EfficientNet, ResNet, VGG"
+  },
+  {
+    "name": "Transformers",
+    "icon": "fa-solid fa-shuffle",
+    "groups": [
+      "dl",
+      "agent"
+    ]
+  },
+  {
+    "name": "Computer Vision",
+    "icon": "fa-solid fa-eye",
+    "groups": [
+      "core",
+      "cv"
+    ]
+  },
+  {
+    "name": "OpenCV",
+    "icon": "fa-solid fa-camera",
+    "groups": [
+      "core",
+      "cv"
+    ]
+  },
+  {
+    "name": "YOLO",
+    "icon": "fa-solid fa-crosshairs",
+    "groups": [
+      "core",
+      "cv"
+    ],
+    "note": "v8, v9, 11, 26"
+  },
+  {
+    "name": "Object Tracking",
+    "icon": "fa-solid fa-location-crosshairs",
+    "groups": [
+      "cv"
+    ],
+    "note": "ByteTrack, SORT"
+  },
+  {
+    "name": "Face Recognition",
+    "icon": "fa-solid fa-face-smile",
+    "groups": [
+      "cv"
+    ],
+    "note": "YuNet, SFace"
+  },
+  {
+    "name": "Pose Estimation",
+    "icon": "fa-solid fa-person-running",
+    "groups": [
+      "cv"
+    ]
+  },
+  {
+    "name": "Segmentation",
+    "icon": "fa-solid fa-object-group",
+    "groups": [
+      "cv"
+    ]
+  },
+  {
+    "name": "OCR",
+    "icon": "fa-solid fa-font",
+    "groups": [
+      "cv"
+    ]
+  },
+  {
+    "name": "MediaPipe",
+    "icon": "fa-solid fa-hand",
+    "groups": [
+      "cv"
+    ]
+  },
+  {
+    "name": "Roboflow",
+    "icon": "fa-solid fa-tags",
+    "groups": [
+      "cv"
+    ],
+    "note": "dataset labelling"
+  },
+  {
+    "name": "Albumentations",
+    "icon": "fa-solid fa-wand-magic",
+    "groups": [
+      "cv",
+      "dl"
+    ],
+    "note": "augmentation"
+  },
+  {
+    "name": "Machine Learning",
+    "icon": "fa-solid fa-robot",
+    "groups": [
+      "core",
+      "ml"
+    ]
+  },
+  {
+    "name": "scikit-learn",
+    "icon": "fa-solid fa-diagram-project",
+    "groups": [
+      "ml"
+    ]
+  },
+  {
+    "name": "XGBoost",
+    "icon": "fa-solid fa-tree",
+    "groups": [
+      "ml"
+    ]
+  },
+  {
+    "name": "LightGBM",
+    "icon": "fa-solid fa-bolt",
+    "groups": [
+      "ml"
+    ]
+  },
+  {
+    "name": "CatBoost",
+    "icon": "fa-solid fa-cat",
+    "groups": [
+      "ml"
+    ]
+  },
+  {
+    "name": "H2O",
+    "icon": "fa-solid fa-droplet",
+    "groups": [
+      "ml"
+    ]
+  },
+  {
+    "name": "AI Agents",
+    "icon": "fa-solid fa-user-astronaut",
+    "groups": [
+      "core",
+      "agent"
+    ],
+    "note": "tool use, function calling"
+  },
+  {
+    "name": "Gemini API",
+    "icon": "fa-solid fa-gem",
+    "groups": [
+      "agent"
+    ]
+  },
+  {
+    "name": "LangChain",
+    "icon": "fa-solid fa-link",
+    "groups": [
+      "agent"
+    ]
+  },
+  {
+    "name": "Hugging Face",
+    "icon": "fa-solid fa-face-grin-stars",
+    "groups": [
+      "agent",
+      "dl"
+    ]
+  },
+  {
+    "name": "Generative AI",
+    "icon": "fa-solid fa-wand-magic-sparkles",
+    "groups": [
+      "core",
+      "agent"
+    ]
+  },
+  {
+    "name": "NumPy",
+    "icon": "fa-solid fa-hashtag",
+    "groups": [
+      "data"
+    ]
+  },
+  {
+    "name": "Pandas",
+    "icon": "fa-solid fa-table",
+    "groups": [
+      "data"
+    ]
+  },
+  {
+    "name": "Polars",
+    "icon": "fa-solid fa-snowflake",
+    "groups": [
+      "data"
+    ]
+  },
+  {
+    "name": "Matplotlib & Seaborn",
+    "icon": "fa-solid fa-chart-line",
+    "groups": [
+      "data"
+    ]
+  },
+  {
+    "name": "EDA",
+    "icon": "fa-solid fa-magnifying-glass-chart",
+    "groups": [
+      "data",
+      "ml"
+    ]
+  },
+  {
+    "name": "Kaggle",
+    "icon": "fa-brands fa-kaggle",
+    "groups": [
+      "core",
+      "data"
+    ]
+  },
+  {
+    "name": "FastAPI",
+    "icon": "fa-solid fa-gauge-high",
+    "groups": [
+      "ops"
+    ]
+  },
+  {
+    "name": "Flask",
+    "icon": "fa-solid fa-flask",
+    "groups": [
+      "ops"
+    ]
+  },
+  {
+    "name": "Streamlit & Gradio",
+    "icon": "fa-solid fa-display",
+    "groups": [
+      "ops"
+    ],
+    "note": "model demos"
+  },
+  {
+    "name": "Docker",
+    "icon": "fa-brands fa-docker",
+    "groups": [
+      "core",
+      "ops"
+    ]
+  },
+  {
+    "name": "MLflow & W&B",
+    "icon": "fa-solid fa-flask-vial",
+    "groups": [
+      "ops"
+    ],
+    "note": "experiment tracking"
+  },
+  {
+    "name": "Supabase",
+    "icon": "fa-solid fa-server",
+    "groups": [
+      "ops"
+    ]
+  },
+  {
+    "name": "React & Next.js",
+    "icon": "fa-brands fa-react",
+    "groups": [
+      "ops"
+    ]
+  },
+  {
+    "name": "Git & GitHub",
+    "icon": "fa-brands fa-git-alt",
+    "groups": [
+      "core",
+      "ops",
+      "remote"
+    ]
+  },
+  {
+    "name": "Linux",
+    "icon": "fa-brands fa-linux",
+    "groups": [
+      "core",
+      "ops",
+      "remote"
+    ]
+  },
+  {
+    "name": "Jupyter & Colab",
+    "icon": "fa-solid fa-book-open",
+    "groups": [
+      "ops",
+      "remote"
+    ],
+    "note": "GPU training"
+  },
+  {
+    "name": "English communication",
+    "icon": "fa-solid fa-comments",
+    "groups": [
+      "remote"
+    ]
+  },
+  {
+    "name": "Documentation",
+    "icon": "fa-solid fa-file-lines",
+    "groups": [
+      "remote"
+    ],
+    "note": "README, notebooks"
+  },
+  {
+    "name": "Team leadership",
+    "icon": "fa-solid fa-people-group",
+    "groups": [
+      "remote",
+      "lead"
+    ],
+    "note": "Club GS, Blood AID Joint GS, team leader"
+  },
+  {
+    "name": "Async collaboration",
+    "icon": "fa-solid fa-clock",
+    "groups": [
+      "remote"
+    ],
+    "note": "GitHub teams, UTC+6"
+  },
+  {
+    "name": "Event & program management",
+    "icon": "fa-solid fa-calendar-check",
+    "groups": [
+      "lead"
+    ],
+    "note": "olympiads, hackathons"
+  },
+  {
+    "name": "Volunteer coordination",
+    "icon": "fa-solid fa-hands-holding-circle",
+    "groups": [
+      "lead"
+    ],
+    "note": "PUB Blood AID, BDOAA"
+  },
+  {
+    "name": "Public communication",
+    "icon": "fa-solid fa-bullhorn",
+    "groups": [
+      "lead"
+    ],
+    "note": "campus ambassador"
+  },
+  {
+    "name": "Outreach & promotion",
+    "icon": "fa-solid fa-share-nodes",
+    "groups": [
+      "lead"
+    ],
+    "note": "student campaigns"
+  },
+  {
+    "name": "Budgeting",
+    "icon": "fa-solid fa-coins",
+    "groups": [
+      "lead"
+    ],
+    "note": "IEEE PUB Treasurer, 2025 onward"
+  },
+  {
+    "name": "Arduino",
+    "icon": "fa-solid fa-microchip",
+    "groups": [
+      "robo"
+    ],
+    "note": "UNO, Nano, Arduino IDE"
+  },
+  {
+    "name": "Embedded C/C++",
+    "icon": "fa-solid fa-code",
+    "groups": [
+      "robo",
+      "lang"
+    ]
+  },
+  {
+    "name": "Motor control",
+    "icon": "fa-solid fa-gears",
+    "groups": [
+      "robo"
+    ],
+    "note": "L298N, PWM"
+  },
+  {
+    "name": "IR sensors",
+    "icon": "fa-solid fa-wave-square",
+    "groups": [
+      "robo"
+    ],
+    "note": "line detection"
+  },
+  {
+    "name": "Circuit prototyping",
+    "icon": "fa-solid fa-plug",
+    "groups": [
+      "robo"
+    ],
+    "note": "breadboard, wiring"
+  }
+]

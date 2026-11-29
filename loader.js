@@ -11,6 +11,10 @@
       window.GITHUB_SHOW = j.github_show;
       window.GITHUB_HIDE = j.github_hidden;
     },
+    kaggle: function (j) { window.KAGGLE = j; },
+    skills: function (j) {
+      window.SKILLS = j.map(function (s) { return [s.name, s.icon, (s.groups || []).join(' '), s.note || '', s.percent || 0]; });
+    },
     /*@adapters*/
   };
 
