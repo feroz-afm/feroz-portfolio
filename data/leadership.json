@@ -83,7 +83,9 @@
     "date": "2026",
     "title": "Team Leader, PUB CSE Fest 2026 Hackathon",
     "text": "Led \"The Penta Labours\", a five-member team.",
-    "points": [],
+    "points": [
+      "**Team:** The Penta Labours, five members, competing in the Hackathon at PUB CSE Fest 2026."
+    ],
     "photos": [
       {
         "image": "img/pubcsefest26-penta-labours.jpg",
