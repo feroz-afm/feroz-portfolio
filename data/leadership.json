@@ -91,7 +91,15 @@
         "alt": "Team The Penta Labours, Hackathon, PUB CSE Fest 2026"
       }
     ],
-    "buttons": []
+    "buttons": [
+      {
+        "label": "View team poster",
+        "icon": "fa-solid fa-image",
+        "style": "violet",
+        "image": "img/pubcsefest26-penta-labours.jpg",
+        "alt": "Team The Penta Labours, Hackathon, PUB CSE Fest 2026"
+      }
+    ]
   },
   {
     "award": false,
