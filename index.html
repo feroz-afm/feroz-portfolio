@@ -430,9 +430,14 @@ html{color-scheme:light}
 ::selection{background:rgba(var(--ar),.25);color:var(--text)}
 html{scrollbar-color:rgba(var(--ar),.55) var(--bg2)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ---------- animated page background (fixed behind everything) ---------- */
+.bgfx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+main,section,header.hero,footer{position:relative;z-index:1}
 </style>
 </head>
 <body>
+<div class="bgfx" aria-hidden="true"></div>
 
 <nav>
   <div class="wrap nav-in">
