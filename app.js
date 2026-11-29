@@ -20,6 +20,7 @@ function renderTimeline(el,items){
     return `<div class="tl-item reveal${it.award?' award':''}"><div class="card"><span class="when">${it.date_icon?`<i class="${esc(it.date_icon)}"></i> `:''}${esc(it.date)}</span><h4>${esc(it.title)}</h4>${it.text?`<p>${rich(it.text)}</p>`:''}${(it.points||[]).length?`<ul class="cert-list">${it.points.map(x=>`<li>${rich(x)}</li>`).join('')}</ul>`:''}${photos?`<div class="gallery">${photos}</div>`:''}${btns?`<div class="cert-btns">${btns}</div>`:''}</div></div>`;
   }).join('\n');
 }
+renderTimeline(document.getElementById('tl-education'),EDUCATION);
 /*@render*/
 /* ---------- Kaggle numbers from data/kaggle.json ---------- */
 document.querySelectorAll('[data-kg]').forEach(e=>{const v=KAGGLE[e.dataset.kg];if(v!==undefined)e.textContent=(e.dataset.prefix||'')+v});

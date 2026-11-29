@@ -28,6 +28,7 @@
                  learned: c.learned, star: c.featured, badge: c.badge, image: c.image, thumb: c.thumb, link_label: c.link_label, link_url: c.link_url };
       });
     },
+    education: function (j) { window.EDUCATION = j; },
     /*@adapters*/
   };
 

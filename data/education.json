@@ -1,0 +1,145 @@
+[
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "Jun 2024 – Present",
+    "title": "B.Sc. in Computer Science and Engineering",
+    "text": "Pundra University of Science & Technology, Bogura. 5th semester, CGPA 3.90 out of 4.00; expected graduation June 2028.",
+    "points": [],
+    "photos": [],
+    "buttons": []
+  },
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "Oct 2026 – Nov 2026",
+    "title": "AI Training Course, Batch 02 (300 hours, 50 classes)",
+    "text": "Government project \"Skill Development of IT-savvy Youth through Artificial Intelligence (AI) Technology\", Department of Youth Development, Ministry of Youth and Sports. Package 2 (Rajshahi and Rangpur divisions), Bogura centre.",
+    "points": [
+      "**Delivered by:** SEO Expate Bangladesh Ltd., European IT Solutions Institute and Kaizen IT Ltd.",
+      "**Covers:** applied AI and generative AI tools for text and images, such as Gemini, Leonardo.AI, Ideogram and Recraft."
+    ],
+    "photos": [
+      {
+        "image": "img/aicourse-group.jpg",
+        "thumb": "img/aicourse-group-thumb.jpg",
+        "alt": "Batch 02 trainees with their course kits"
+      },
+      {
+        "image": "img/aicourse-selfie.jpg",
+        "thumb": "img/aicourse-selfie-thumb.jpg",
+        "alt": "At the AI training lab, Bogura"
+      },
+      {
+        "image": "img/aicourse-bag.jpg",
+        "thumb": "img/aicourse-bag-thumb.jpg",
+        "alt": "Course kit from the Department of Youth Development AI project"
+      },
+      {
+        "image": "img/aicourse-schedule.jpg",
+        "thumb": "img/aicourse-schedule-thumb.jpg",
+        "alt": "Training schedule booklet for the AI skill development project"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Course work on GitHub",
+        "icon": "fa-brands fa-github",
+        "style": "ghost",
+        "url": "https://github.com/feroz-afm/dyd-ai-course-batch02-roll011"
+      }
+    ]
+  },
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "2026 – Present",
+    "title": "Apna College Prime 3.0: AI/ML",
+    "text": "Mathematics for ML, deep learning and generative AI (online).",
+    "points": [],
+    "photos": [],
+    "buttons": []
+  },
+  {
+    "award": false,
+    "date_icon": "fa-solid fa-microchip",
+    "date": "Robotics learning",
+    "title": "Arduino Nano and UNO practice",
+    "text": "Hands-on sessions at Pundra University to learn microcontrollers for robotics: building breadboard circuits with an Arduino Nano, wiring LEDs and IR sensor modules, and writing and uploading code from the Arduino IDE.",
+    "points": [],
+    "photos": [
+      {
+        "image": "img/robot-nano-1.jpg",
+        "thumb": "img/robot-nano-1-thumb.jpg",
+        "alt": "Programming an Arduino Nano circuit with teammates"
+      },
+      {
+        "image": "img/robot-nano-2.jpg",
+        "thumb": "img/robot-nano-2-thumb.jpg",
+        "alt": "Testing an LED and IR sensor circuit on a breadboard"
+      },
+      {
+        "image": "img/robot-nano-3.jpg",
+        "thumb": "img/robot-nano-3-thumb.jpg",
+        "alt": "Arduino Nano practice session at Pundra University"
+      }
+    ],
+    "buttons": []
+  },
+  {
+    "award": false,
+    "date_icon": "fa-solid fa-microphone",
+    "date": "2025 · Symposium",
+    "title": "IEEE Computer Society Bangladesh Chapter Summer Symposium 2025",
+    "text": "Attended the symposium hosted by the Faculty of Computer Science and Engineering, Hajee Mohammad Danesh Science and Technology University (HSTU), Dinajpur, including the inauguration ceremony and technical sessions.",
+    "points": [],
+    "photos": [
+      {
+        "image": "img/ieeecs25-frame.jpg",
+        "thumb": "img/ieeecs25-frame-thumb.jpg",
+        "alt": "At the IEEE CS Bangladesh Chapter Summer Symposium 2025, HSTU"
+      },
+      {
+        "image": "img/ieeecs25-linkedin-frame.jpg",
+        "thumb": "img/ieeecs25-linkedin-frame-thumb.jpg",
+        "alt": "Symposium photo frame with the event kit"
+      },
+      {
+        "image": "img/ieeecs25-inauguration.jpg",
+        "thumb": "img/ieeecs25-inauguration-thumb.jpg",
+        "alt": "Inauguration ceremony of the Summer Symposium 2025"
+      },
+      {
+        "image": "img/ieeecs25-session.jpg",
+        "thumb": "img/ieeecs25-session-thumb.jpg",
+        "alt": "Technical session in the Programmers Arena lab"
+      },
+      {
+        "image": "img/ieeecs25-selfie.jpg",
+        "thumb": "img/ieeecs25-selfie-thumb.jpg",
+        "alt": "In the symposium auditorium"
+      }
+    ],
+    "buttons": []
+  },
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "2020",
+    "title": "Higher Secondary Certificate (HSC)",
+    "text": "Govt. Shah Sultan College, Bogura.",
+    "points": [],
+    "photos": [],
+    "buttons": []
+  },
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "2017",
+    "title": "Secondary School Certificate (SSC)",
+    "text": "Gabtali Govt. Pilot School, Gabtali, Bogura.",
+    "points": [],
+    "photos": [],
+    "buttons": []
+  }
+]
