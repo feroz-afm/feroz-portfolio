@@ -17,7 +17,7 @@
   --ok:#22c55e; --radius:16px;
   /* colours the rest of the CSS reads, so a palette change only touches this block */
   --ar:34,211,238; --ar2:139,92,246; --ar3:148,197,255; --bgr:8,13,24;
-  --accent-light:#67e8f9; --accent-text:var(--accent-text); --accent2-text:var(--accent2-text);
+  --accent-light:var(--accent-light); --accent-text:var(--accent-text); --accent2-text:var(--accent2-text);
   --chip:var(--chip); --fb:var(--fb); --line2:var(--line2); --sh:var(--sh); --sh2:var(--sh2); --frame-bg:var(--frame-bg);
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -58,11 +58,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(var(--bgr),.8
 /* hero */
 .hero{min-height:100vh;display:flex;align-items:center;padding-top:110px;overflow:hidden;background:radial-gradient(800px 520px at 78% 45%,rgba(var(--ar),.14),transparent 60%),radial-gradient(700px 500px at 8% 15%,rgba(var(--ar2),.18),transparent 60%),radial-gradient(600px 400px at 50% 110%,rgba(251,191,36,.07),transparent 60%),var(--bg)}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;position:relative}
-.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 18px;border-radius:999px;border:1px solid rgba(var(--ar),.35);background:rgba(var(--ar),.08);color:#67e8f9;font-weight:600;font-size:.88rem}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 18px;border-radius:999px;border:1px solid rgba(var(--ar),.35);background:rgba(var(--ar),.08);color:var(--accent-light);font-weight:600;font-size:.88rem}
 .pill i.live{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
 .hero h1{font-size:clamp(2.6rem,6vw,4.6rem);margin:22px 0 12px;letter-spacing:-.02em}
-.grad{background:linear-gradient(90deg,#67e8f9,var(--accent) 35%,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grad{background:linear-gradient(90deg,var(--accent-light),var(--accent) 35%,var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .from{color:var(--muted);font-size:1.15rem;display:flex;align-items:center;gap:8px}
 .role{font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--muted);margin:18px 0 18px;font-family:"Space Grotesk",Inter,system-ui,sans-serif;min-height:2.4em}
 .role b{color:#fff}
@@ -136,7 +136,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(var(--bgr),.8
 .fbtn{padding:10px 18px;border-radius:999px;border:1px solid var(--line2);background:var(--fb);color:var(--muted);font-weight:600;font-size:.88rem;cursor:pointer;font-family:inherit;box-shadow:0 4px 0 var(--sh);transition:transform .12s,box-shadow .12s,color .2s,background .2s}
 .fbtn:hover{color:var(--text);transform:translateY(-2px);box-shadow:0 6px 0 var(--sh)}
 .fbtn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--sh)}
-.fbtn.on{background:linear-gradient(180deg,#67e8f9,var(--accent));color:var(--ink);border-color:transparent;box-shadow:0 4px 0 var(--accent-dark)}
+.fbtn.on{background:linear-gradient(180deg,var(--accent-light),var(--accent));color:var(--ink);border-color:transparent;box-shadow:0 4px 0 var(--accent-dark)}
 
 /* skills */
 .skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
@@ -180,8 +180,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(var(--bgr),.8
 .cp-head{display:flex;gap:14px;align-items:center}
 .cp-head h3{font-size:1.15rem}
 .cp-head span{color:var(--muted);font-size:.9rem}
-.cp-head a{color:#67e8f9}
-.cp-ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#fbbf24,#60a5fa);color:#04161d;font-size:1.3rem;box-shadow:0 5px 0 #1e3a8a}
+.cp-head a{color:var(--accent-light)}
+.cp-ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#fbbf24,var(--accent2));color:#04161d;font-size:1.3rem;box-shadow:0 5px 0 #1e3a8a}
 .cp-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .cp-stats div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
 .cp-stats b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:1.5rem;color:var(--amber)}
@@ -243,7 +243,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(var(--bgr),.8
 .cert ul{list-style:none;color:var(--muted);font-size:.9rem}
 .cert li{padding-left:18px;position:relative;margin:4px 0}
 .cert li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
-.vlink{color:#67e8f9;font-weight:600;font-size:.86rem;display:inline-flex;gap:6px;align-items:center;margin-top:auto}
+.vlink{color:var(--accent-light);font-weight:600;font-size:.86rem;display:inline-flex;gap:6px;align-items:center;margin-top:auto}
 .vlink:hover{color:#fff}
 .small-certs{margin-top:22px;color:var(--muted);font-size:.92rem;text-align:center}
 .small-certs a{color:var(--accent2-text);border-bottom:1px dashed var(--accent2)}
@@ -344,7 +344,7 @@ footer{padding:34px 0;border-top:1px solid var(--line);color:var(--dim);font-siz
 /* skill card: dotted level meter on hover */
 .skill{padding-bottom:46px}
 .skill i,.skill svg{transition:transform .35s cubic-bezier(.3,1.5,.5,1),color .25s,text-shadow .25s}
-.skill:hover i{transform:scale(1.18) translateY(-2px);color:#67e8f9;text-shadow:0 0 22px rgba(var(--ar),.6)}
+.skill:hover i{transform:scale(1.18) translateY(-2px);color:var(--accent-light);text-shadow:0 0 22px rgba(var(--ar),.6)}
 .meter{position:absolute;left:14px;right:14px;bottom:14px;display:flex;align-items:center;gap:8px;opacity:0;transform:translateY(6px);transition:opacity .3s ease,transform .3s ease}
 .skill:hover .meter{opacity:1;transform:none}
 .meter .dots{flex:1;display:flex;gap:2px}
@@ -453,7 +453,7 @@ footer{padding:34px 0;border-top:1px solid var(--line);color:var(--dim);font-siz
       <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
       <div class="chip" style="top:56%;left:-16%"><i class="fa-brands fa-python" style="color:#4ade80"></i>Python</div>
       <div class="chip" style="top:72%;right:-12%"><i class="fa-solid fa-eye" style="color:var(--accent)"></i>Computer Vision</div>
-      <div class="chip" style="bottom:4%;left:-8%"><i class="fa-solid fa-brain" style="color:#a78bfa"></i>Deep Learning</div>
+      <div class="chip" style="bottom:4%;left:-8%"><i class="fa-solid fa-brain" style="color:var(--accent2)"></i>Deep Learning</div>
     </div>
   </div>
   <a href="#about" class="scroll-cue"><span class="mouse"></span>SCROLL</a>
