@@ -451,6 +451,10 @@ main,section,header.hero,footer{position:relative;z-index:1}
 @keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-5%)}60%{transform:translate(-6%,-2%)}80%{transform:translate(5%,4%)}100%{transform:translate(0,0)}}
 .bgfx .spot{position:absolute;left:0;top:0;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;background:radial-gradient(circle,rgba(110,222,180,.30),transparent 62%);will-change:transform;opacity:0;transition:opacity .6s}
 .bgfx .spot.on{opacity:1}
+
+/* a thin line draws across the top of each section as it is reached */
+section+section::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;z-index:2;background:linear-gradient(90deg,transparent,rgba(var(--ar),.6),transparent);transform:scaleX(0);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+section.seen::before{transform:scaleX(1)}
 </style>
 </head>
 <body>
