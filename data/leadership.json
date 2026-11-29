@@ -65,7 +65,15 @@
         "alt": "IEEE PUB Student Branch Executive Committee 2025–2026"
       }
     ],
-    "buttons": []
+    "buttons": [
+      {
+        "label": "View committee",
+        "icon": "fa-solid fa-users",
+        "style": "violet",
+        "image": "img/ieeepub-ec-2025.jpg",
+        "alt": "IEEE PUB Student Branch Executive Committee 2025–2026"
+      }
+    ]
   },
   {
     "award": false,
