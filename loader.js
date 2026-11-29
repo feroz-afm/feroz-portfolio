@@ -22,6 +22,12 @@
       });
     },
     demos: function (j) { window.DEMOS = j; },
+    certificates: function (j) {
+      window.CERTS = j.map(function (c) {
+        return { group: c.group, key: c.file_name, icon: c.icon, org: c.organization, t: c.title, by: c.taught_by, date: c.date, verify: c.coursera_verify_id,
+                 learned: c.learned, star: c.featured, badge: c.badge, image: c.image, thumb: c.thumb, link_label: c.link_label, link_url: c.link_url };
+      });
+    },
     /*@adapters*/
   };
 

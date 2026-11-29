@@ -11,15 +11,23 @@ document.querySelectorAll('[data-kg]').forEach(e=>{const v=KAGGLE[e.dataset.kg];
   document.getElementById('gh-grid').innerHTML=list.map(x=>`<a class="card gh-item tilt" href="${esc(x.html_url)}" target="_blank" rel="noopener"><b>${esc(x.name.replace(/[-_]+/g,' '))}</b><p>${esc(x.description||'Repository on GitHub')}</p><div class="gh-meta">${x.language?`<span><i class="dot"></i>${esc(x.language)}</span>`:''}<span><i class="fa-regular fa-star"></i> ${esc(x.stargazers_count)}</span><span><i class="fa-regular fa-clock"></i> ${esc(new Date(x.pushed_at).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}</span></div></a>`).join('');
   document.getElementById('gh-live').hidden=false;
 }catch(e){}})();
-/* ---------- certificates from data.js ---------- */
+/* ---------- certificates from data/certificates.json ---------- */
 (function(){const e=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const card=c=>`<div class="card cert tilt reveal${c.star?' star':''}">${c.group==='ai'?'<span class="badge">AI · ML · CV</span>':''}
-  <button class="cert-img" data-full="img/cert-${c.key}.jpg" data-alt="${e(c.t)} certificate" aria-label="Enlarge certificate: ${e(c.t)}"><img src="img/cert-${c.key}-thumb.jpg" alt="${e(c.t)} certificate" loading="lazy"></button>
-  <div class="org"><i class="${c.icon}"></i>${e(c.org)}</div><h3>${e(c.t)}</h3>${c.by?`<span class="date">Taught by ${e(c.by)}</span>`:''}
+const dir=p=>String(p).replace(/^\//,'');
+const card=c=>{
+  const full=c.image?dir(c.image):'img/cert-'+c.key+'.jpg';
+  const thumb=c.thumb?dir(c.thumb):(c.image?full:'img/cert-'+c.key+'-thumb.jpg');
+  const badge=c.badge||(c.group==='ai'?'AI · ML · CV':'');
+  const ext=/^https?:/.test(c.link_url||'');
+  const link=c.verify?`<a class="vlink" href="https://coursera.org/verify/${e(c.verify)}" target="_blank" rel="noopener">Verify on Coursera <i class="fa-solid fa-arrow-up-right-from-square"></i></a>`
+    :(c.link_url?`<a class="vlink" href="${e(c.link_url)}"${ext?' target="_blank" rel="noopener"':''}>${e(c.link_label||'Details')} <i class="fa-solid fa-arrow-${ext?'up-right-from-square':'down'}"></i></a>`:'');
+  return `<div class="card cert tilt reveal${c.star?' star':''}">${badge?`<span class="badge">${e(badge)}</span>`:''}
+  ${(c.image||c.key)?`<button class="cert-img" data-full="${e(full)}" data-alt="${e(c.t)} certificate" aria-label="Enlarge certificate: ${e(c.t)}"><img src="${e(thumb)}" alt="${e(c.t)} certificate" loading="lazy"></button>`:''}
+  <div class="org"><i class="${e(c.icon)}"></i>${e(c.org)}</div><h3>${e(c.t)}</h3>${c.by?`<span class="date">Taught by ${e(c.by)}</span>`:''}
   <p class="learn"><b>Learned:</b> ${e(c.learned)}</p><span class="date">${e(c.date)}</span>
-  <a class="vlink" href="https://coursera.org/verify/${c.verify}" target="_blank" rel="noopener">Verify on Coursera <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>`;
+  ${link}</div>`;};
 document.getElementById('cert-ai').innerHTML=CERTS.filter(c=>c.group==='ai').map(card).join('');
-document.getElementById('cert-other').innerHTML=CERTS.filter(c=>c.group!=='ai').map(card).join('')+`<div class="card cert tilt reveal"><span class="badge" style="background:rgba(255,255,255,.12);color:#fff">Training</span><div class="org"><i class="fa-solid fa-chalkboard-user"></i>Government of Bangladesh · Department of Youth Development</div><h3>AI Training Course, Batch 02 (300 hours)</h3><p class="learn"><b>Learned:</b> applied AI and generative AI tools for text and images.</p><span class="date">October – November 2026</span><a class="vlink" href="#journey">Details and photos <i class="fa-solid fa-arrow-down"></i></a></div>`;})();
+document.getElementById('cert-other').innerHTML=CERTS.filter(c=>c.group!=='ai').map(card).join('');})();
 /* ---------- contact + socials from data.js ---------- */
 document.getElementById('contact-items').innerHTML=`
   <div class="c-item"><span class="ic"><i class="fa-solid fa-envelope"></i></span><div><small>Email</small><a href="mailto:${PROFILE.email}">${PROFILE.email}</a></div></div>
