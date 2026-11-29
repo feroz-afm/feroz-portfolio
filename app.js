@@ -1,3 +1,26 @@
+/* ---------- content that comes from data/*.json ---------- */
+const SITE=(()=>{
+  const esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  /* The only markup allowed in text fields: **bold** and {kaggle.rank} style numbers from data/kaggle.json */
+  const rich=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\{kaggle\.(\w+)\}/g,(m,k)=>`<span data-kg="${k}">${esc(typeof KAGGLE!=='undefined'&&KAGGLE[k]!==undefined?KAGGLE[k]:'')}</span>`);
+  /* image paths may be written with or without a leading slash */
+  const path=p=>String(p||'').replace(/^\//,'');
+  return {esc,rich,path};
+})();
+/* a timeline (education, leadership, achievements): dated cards with optional bullets, photo gallery and buttons */
+function renderTimeline(el,items){
+  if(!el)return;
+  const {esc,rich,path}=SITE;
+  el.innerHTML=(items||[]).map(it=>{
+    const photos=(it.photos||[]).map(p=>`<button class="thumb" data-full="${esc(path(p.image))}" aria-label="${esc(p.alt)}"><img src="${esc(path(p.thumb||p.image))}" alt="${esc(p.alt)}" loading="lazy"></button>`).join('');
+    const btns=(it.buttons||[]).map(b=>{
+      const cls='btn sm'+(b.style?' '+esc(b.style):''),ic=b.icon?`<i class="${esc(b.icon)}"></i>`:'';
+      return b.image?`<button class="${cls}" data-full="${esc(path(b.image))}" data-alt="${esc(b.alt||b.label)}">${ic}${esc(b.label)}</button>`
+                    :`<a class="${cls}" href="${esc(b.url)}" target="_blank" rel="noopener">${ic}${esc(b.label)}</a>`;}).join('');
+    return `<div class="tl-item reveal${it.award?' award':''}"><div class="card"><span class="when">${it.date_icon?`<i class="${esc(it.date_icon)}"></i> `:''}${esc(it.date)}</span><h4>${esc(it.title)}</h4>${it.text?`<p>${rich(it.text)}</p>`:''}${(it.points||[]).length?`<ul class="cert-list">${it.points.map(x=>`<li>${rich(x)}</li>`).join('')}</ul>`:''}${photos?`<div class="gallery">${photos}</div>`:''}${btns?`<div class="cert-btns">${btns}</div>`:''}</div></div>`;
+  }).join('\n');
+}
+/*@render*/
 /* ---------- Kaggle numbers from data/kaggle.json ---------- */
 document.querySelectorAll('[data-kg]').forEach(e=>{const v=KAGGLE[e.dataset.kg];if(v!==undefined)e.textContent=(e.dataset.prefix||'')+v});
 /* ---------- latest repos, live from GitHub ---------- */
