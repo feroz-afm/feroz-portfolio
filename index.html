@@ -472,6 +472,10 @@ section.seen::before{transform:scaleX(1)}
 .card{position:relative}
 .card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),rgba(var(--ar),.13),transparent 65%)}
 .card:hover::after{opacity:1}
+
+/* section headings: a short bar grows under the title when it appears */
+.head h2::after{content:"";display:block;width:0;height:4px;border-radius:4px;margin:14px auto 0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .9s .35s cubic-bezier(.2,.7,.2,1)}
+.head.in h2::after,.head:not(.reveal) h2::after{width:64px}
 </style>
 </head>
 <body>
