@@ -1145,6 +1145,9 @@ document.getElementById('cform').addEventListener('submit',e=>{
   const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');o.unobserve(e.target);}}),{threshold:.08});
   document.querySelectorAll('section').forEach(x=>o.observe(x));
 })();
+
+/* ---------- card glow follows the pointer ---------- */
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');},{passive:true});
 </script>
 </body>
 </html>
