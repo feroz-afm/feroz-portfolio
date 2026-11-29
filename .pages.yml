@@ -1,0 +1,226 @@
+# Pages CMS (https://pagescms.org) settings: lets you edit the site from a form, without touching code.
+# Sign in there with GitHub, open this repository and pick the main branch. Every Save is a normal commit,
+# and Vercel updates the live site by itself about a minute later. See EDITING.md.
+
+media:
+  input: img
+  output: /img
+
+content:
+  - name: profile
+    label: Contact, links and GitHub
+    type: file
+    path: data/profile.json
+    format: json
+    fields:
+      - name: name
+        label: "Full name"
+      - name: email
+        label: "Email"
+      - name: phone_display
+        label: "Phone (as shown on the site)"
+      - name: phone_international
+        label: "Phone for the WhatsApp link"
+        description: "Digits only, with country code, for example 8801794525185"
+      - name: location
+        label: "Location"
+      - name: cv_file
+        label: "CV file name"
+        description: "The PDF in the repository root. Upload a new PDF with the same name to replace the CV."
+      - name: specialties
+        label: "Specialized in (line under your name)"
+        list: true
+      - name: github_user
+        label: "GitHub username"
+      - name: github_show
+        label: "How many GitHub repositories to show"
+        type: number
+      - name: github_hidden
+        label: "GitHub repositories to leave out"
+        list: true
+      - name: socials
+        label: "Social links"
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: "Name"
+          - name: icon
+            label: "Icon"
+            description: "Font Awesome class, for example fa-brands fa-github (icons: fontawesome.com/icons)"
+          - name: url
+            label: "Link"
+  - name: kaggle
+    label: Kaggle numbers
+    type: file
+    path: data/kaggle.json
+    format: json
+    fields:
+      - name: rank
+        label: "Rank"
+        type: number
+      - name: total
+        label: "Total ranked users"
+        description: "Written with a comma, for example 57,237"
+      - name: best
+        label: "Best rank"
+        type: number
+      - name: notebooks
+        label: "Notebooks"
+        type: number
+      - name: medals
+        label: "Medals"
+        type: number
+      - name: datasets
+        label: "Datasets"
+        type: number
+      - name: upvotes
+        label: "Upvotes"
+        type: number
+      - name: competitions
+        label: "Competitions"
+        type: number
+      - name: updated
+        label: "Last updated"
+        description: "For example November 2026"
+  - name: skills
+    label: Skills
+    type: file
+    path: data/skills.json
+    format: json
+    list: true
+    fields:
+      - name: name
+        label: "Skill"
+      - name: icon
+        label: "Icon"
+        description: "Font Awesome class, for example fa-brands fa-python"
+      - name: groups
+        label: "Groups"
+        description: "Any of: core, lang, dl, cv, ml, agent, data, ops, robo, lead, remote. \"core\" shows it in the Core Skills row; ml, dl, cv also put it on those pages."
+        list: true
+      - name: note
+        label: "Small note under the skill"
+      - name: percent
+        label: "Level (0 to 100). Leave empty for the default"
+        type: number
+  - name: projects
+    label: Projects
+    type: file
+    path: data/projects.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: "Project name"
+      - name: tag
+        label: "Short label above the title"
+        description: "For example Computer Vision · Deep Learning"
+      - name: groups
+        label: "Groups"
+        description: "Any of: cv, dl, ml, ai, sw, featured. \"featured\" shows it in the Featured filter; cv, dl, ml also put it on those pages."
+        list: true
+      - name: color
+        label: "Card colour"
+        description: "g1, g2, g3, g4 or g5"
+      - name: icon
+        label: "Icon"
+        description: "Font Awesome class"
+      - name: image
+        label: "Cover picture (optional)"
+        type: image
+      - name: description
+        label: "Description"
+        type: text
+      - name: metric
+        label: "Result line (optional)"
+      - name: stack
+        label: "Tools used"
+        list: true
+      - name: links
+        label: "Links"
+        type: object
+        description: "Label GitHub, Kaggle, Live app or Demo video gets its own icon"
+        list: true
+        fields:
+          - name: label
+            label: "Label"
+          - name: url
+            label: "Link"
+      - name: team_leader
+        label: "Show the Team leader badge"
+        type: boolean
+      - name: note
+        label: "Note shown when there are no links"
+  - name: demos
+    label: Demo videos
+    type: file
+    path: data/demos.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: "Title"
+      - name: desc
+        label: "Description"
+        type: text
+      - name: url
+        label: "LinkedIn or YouTube post"
+      - name: video
+        label: "Video file name (optional)"
+        description: "An .mp4 uploaded to the repository root"
+      - name: thumb
+        label: "Cover picture"
+        type: image
+      - name: live
+        label: "Live app link (optional)"
+  - name: certificates
+    label: Certificates
+    type: file
+    path: data/certificates.json
+    format: json
+    list: true
+    fields:
+      - name: group
+        label: "Section"
+        description: "ai = \"AI, ML and CV\" certificates, other = everything else"
+      - name: title
+        label: "Certificate title"
+      - name: organization
+        label: "Issued by"
+      - name: icon
+        label: "Icon"
+        description: "Font Awesome class"
+      - name: taught_by
+        label: "Taught by (optional)"
+      - name: date
+        label: "Date"
+      - name: learned
+        label: "What I learned"
+        type: text
+      - name: image
+        label: "Certificate image"
+        type: image
+        description: "The picture people can enlarge"
+      - name: thumb
+        label: "Small version of the image (optional)"
+        type: image
+        description: "If empty, the big image is used"
+      - name: file_name
+        label: "Old style image name"
+        description: "Only for existing entries: uses img/cert-NAME.jpg. New entries should use the image field instead."
+      - name: coursera_verify_id
+        label: "Coursera verification id (optional)"
+      - name: link_label
+        label: "Link text (when there is no Coursera id)"
+      - name: link_url
+        label: "Link address (when there is no Coursera id)"
+      - name: badge
+        label: "Badge text (optional)"
+      - name: featured
+        label: "Highlight this certificate"
+        type: boolean
+      - name: topic_pages
+        label: "Also show on these pages"
+        description: "Any of: ml, dl, cv"
+        list: true
