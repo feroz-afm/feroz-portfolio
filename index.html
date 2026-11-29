@@ -455,6 +455,10 @@ main,section,header.hero,footer{position:relative;z-index:1}
 /* a thin line draws across the top of each section as it is reached */
 section+section::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;z-index:2;background:linear-gradient(90deg,transparent,rgba(var(--ar),.6),transparent);transform:scaleX(0);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
 section.seen::before{transform:scaleX(1)}
+
+/* hero: the name gradient drifts, a soft coloured ring turns behind the portrait */
+.grad{background-size:200% 100%;animation:gshift 7s ease-in-out infinite alternate}
+@keyframes gshift{to{background-position:100% 0}}
 </style>
 </head>
 <body>
