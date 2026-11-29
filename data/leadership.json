@@ -6,7 +6,13 @@
     "title": "General Secretary, Pundra University Computer & Programming Club",
     "text": "Executive Committee 2026–2027.",
     "points": [],
-    "photos": [],
+    "photos": [
+      {
+        "image": "img/pucpc-gs-2026.jpg",
+        "thumb": "img/pucpc-gs-2026-thumb.jpg",
+        "alt": "General Secretary poster, Pundra University Computer & Programming Club, Executive Committee 2026–2027"
+      }
+    ],
     "buttons": []
   },
   {
