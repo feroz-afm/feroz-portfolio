@@ -62,7 +62,7 @@ if (d) d.forEach((c, i) => {
   d.forEach((it, i) => {
     const w = '#' + (i + 1) + ' ' + (it.title || '');
     need(f, w, it, ['date', 'title']);
-    (it.photos || []).forEach((p, k) => { pic(f, w + ' photo ' + (k + 1), p.image, true); pic(f, w + ' photo ' + (k + 1), p.thumb, false); if (!p.alt) bad(f, w + ' photo ' + (k + 1), 'missing description'); });
+    (it.photos || []).forEach((p, k) => { pic(f, w + ' photo ' + (k + 1), p.image, true); pic(f, w + ' photo ' + (k + 1), p.thumb, false); if (!p.alt) bad(f, w + ' photo ' + (k + 1), 'missing description'); if (p.image && !p.thumb) note(f, w + ' photo ' + (k + 1), 'no small version, so the big image is also used in the card (a smaller file loads faster)'); });
     (it.buttons || []).forEach((b, k) => {
       const bw = w + ' button ' + (k + 1);
       need(f, bw, b, ['label']);
