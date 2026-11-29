@@ -1108,6 +1108,15 @@ document.getElementById('cform').addEventListener('submit',e=>{
   window.location.href=url;
   document.getElementById('cnote').textContent='Your email app should open with the message. If it does not, write to '+PROFILE.email+'.';
 });
+
+/* ---------- soft light that follows the pointer ---------- */
+(function(){
+  const spot=document.getElementById('spot');if(!spot||!matchMedia('(hover:hover)').matches)return;
+  let tx=0,ty=0,x=0,y=0,run=false;
+  const loop=()=>{x+=(tx-x)*.12;y+=(ty-y)*.12;spot.style.transform=`translate3d(${x}px,${y}px,0)`;if(Math.abs(tx-x)+Math.abs(ty-y)>.5)requestAnimationFrame(loop);else run=false;};
+  addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;if(!spot.classList.contains('on')){x=tx;y=ty;spot.classList.add('on');}if(!run){run=true;requestAnimationFrame(loop);}},{passive:true});
+  document.addEventListener('pointerleave',()=>spot.classList.remove('on'));
+})();
 </script>
 </body>
 </html>
