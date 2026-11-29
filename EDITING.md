@@ -29,6 +29,8 @@ Site-er shob content ekhon `data/` folder-er JSON file-e ache. Tumi form diye ed
 - **Photos**-e **Add an entry** diye chobi upload koro, ar ekta chhoto description likho. Chobi tap korle boro hoye khole.
 - **Buttons**-e certificate-er chobi dile "viewer" khole, **Link** dile web page khole.
 
+Leadership-er jei entry-te chobi nai (jemon General Secretary, Treasurer), oikhane **Photos**-e chobi dile card-er niche chobi dekhabe, ar **Buttons**-e "View poster" button dile boro kore khole.
+
 Notun entry list-er niche jora hoy. Order bodlate entry-ta drag kore ghorao.
 
 ## Text-e bold ar Kaggle number
