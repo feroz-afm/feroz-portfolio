@@ -1,4 +1,4 @@
-/* ---------- Kaggle numbers from data.js (KAGGLE) ---------- */
+/* ---------- Kaggle numbers from data/kaggle.json ---------- */
 document.querySelectorAll('[data-kg]').forEach(e=>{const v=KAGGLE[e.dataset.kg];if(v!==undefined)e.textContent=(e.dataset.prefix||'')+v});
 /* ---------- latest repos, live from GitHub ---------- */
 (async()=>{try{
@@ -28,7 +28,7 @@ const card=c=>{
   ${link}</div>`;};
 document.getElementById('cert-ai').innerHTML=CERTS.filter(c=>c.group==='ai').map(card).join('');
 document.getElementById('cert-other').innerHTML=CERTS.filter(c=>c.group!=='ai').map(card).join('');})();
-/* ---------- contact + socials from data.js ---------- */
+/* ---------- contact + socials from data/profile.json ---------- */
 document.getElementById('contact-items').innerHTML=`
   <div class="c-item"><span class="ic"><i class="fa-solid fa-envelope"></i></span><div><small>Email</small><a href="mailto:${PROFILE.email}">${PROFILE.email}</a></div></div>
   <div class="c-item"><span class="ic"><i class="fa-solid fa-phone"></i></span><div><small>Phone / WhatsApp</small><a href="https://wa.me/${PROFILE.phoneIntl}" target="_blank" rel="noopener">${PROFILE.phoneDisplay}</a></div></div>
