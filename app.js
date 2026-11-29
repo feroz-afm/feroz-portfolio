@@ -57,7 +57,7 @@ const card=c=>{
   const ext=/^https?:/.test(c.link_url||'');
   const link=c.verify?`<a class="vlink" href="https://coursera.org/verify/${e(c.verify)}" target="_blank" rel="noopener">Verify on Coursera <i class="fa-solid fa-arrow-up-right-from-square"></i></a>`
     :(c.link_url?`<a class="vlink" href="${e(c.link_url)}"${ext?' target="_blank" rel="noopener"':''}>${e(c.link_label||'Details')} <i class="fa-solid fa-arrow-${ext?'up-right-from-square':'down'}"></i></a>`:'');
-  return `<div class="card cert tilt reveal${c.star?' star':''}">${badge?`<span class="badge">${e(badge)}</span>`:''}
+  return `<div class="card cert tilt reveal${c.star?' star':''}" data-topics="${e((c.topics||[]).join(' '))}">${badge?`<span class="badge">${e(badge)}</span>`:''}
   ${(c.image||c.key)?`<button class="cert-img" data-full="${e(full)}" data-alt="${e(c.t)} certificate" aria-label="Enlarge certificate: ${e(c.t)}"><img src="${e(thumb)}" alt="${e(c.t)} certificate" loading="lazy"></button>`:''}
   <div class="org"><i class="${e(c.icon)}"></i>${e(c.org)}</div><h3>${e(c.t)}</h3>${c.by?`<span class="date">Taught by ${e(c.by)}</span>`:''}
   <p class="learn"><b>Learned:</b> ${e(c.learned)}</p><span class="date">${e(c.date)}</span>
@@ -170,9 +170,9 @@ const PAGES=['home','ml','dl','cv','projects','kaggle','certificates','achieveme
 const ALIAS={about:'home',skills:'home',research:'home',demos:'projects',certifications:'certificates'};
 const TITLES={home:'Md Feroz Ahmed · AI/ML and Computer Vision',ml:'Machine Learning',dl:'Deep Learning',cv:'Computer Vision',projects:'Projects',kaggle:'Kaggle',certificates:'Certificates',achievements:'Achievements',leadership:'Leadership',education:'Education',contact:'Contact'};
 const TOPICS={
-  ml:{icon:'fa-solid fa-chart-pie',eb:'Machine Learning',h:'Machine learning, end to end',p:'Regression, classification, feature engineering, evaluation and Kaggle practice, backed by the Stanford and DeepLearning.AI specialization.',f:'ml',certs:['ml-spec','ml-supervised','ml-advanced','ml-unsupervised','ibm-ml-python','ibm-eda'],act:[['#kaggle','fa-brands fa-kaggle','Kaggle notebooks'],['#certificates','fa-solid fa-certificate','All certificates']]},
-  dl:{icon:'fa-solid fa-brain',eb:'Deep Learning',h:'Neural networks that ship',p:'CNNs, transfer learning, Transformers and detectors trained in PyTorch and TensorFlow.',f:'dl',certs:['ml-advanced','ml-spec'],act:[['#projects','fa-solid fa-laptop-code','All projects'],['#kaggle','fa-brands fa-kaggle','Kaggle notebooks']]},
-  cv:{icon:'fa-solid fa-eye',eb:'Computer Vision',h:'Teaching machines to see',p:'Detection, tracking, face recognition and OCR, from a trained model to a working app.',f:'cv',certs:['opencv'],act:[['#demos','fa-solid fa-circle-play','Watch demos'],['#projects','fa-solid fa-laptop-code','All projects']]}
+  ml:{icon:'fa-solid fa-chart-pie',eb:'Machine Learning',h:'Machine learning, end to end',p:'Regression, classification, feature engineering, evaluation and Kaggle practice, backed by the Stanford and DeepLearning.AI specialization.',f:'ml',act:[['#kaggle','fa-brands fa-kaggle','Kaggle notebooks'],['#certificates','fa-solid fa-certificate','All certificates']]},
+  dl:{icon:'fa-solid fa-brain',eb:'Deep Learning',h:'Neural networks that ship',p:'CNNs, transfer learning, Transformers and detectors trained in PyTorch and TensorFlow.',f:'dl',act:[['#projects','fa-solid fa-laptop-code','All projects'],['#kaggle','fa-brands fa-kaggle','Kaggle notebooks']]},
+  cv:{icon:'fa-solid fa-eye',eb:'Computer Vision',h:'Teaching machines to see',p:'Detection, tracking, face recognition and OCR, from a trained model to a working app.',f:'cv',act:[['#demos','fa-solid fa-circle-play','Watch demos'],['#projects','fa-solid fa-laptop-code','All projects']]}
 };
 const pgEls=[...document.querySelectorAll('.pg')];
 const navLinks=[...document.querySelectorAll('[data-p]')];
@@ -190,7 +190,7 @@ function buildTopic(k){
   const pr=[...document.querySelectorAll('#proj-grid .proj')].filter(x=>x.dataset.c.split(' ').includes(T.f));
   fill('tp-projs',pr);
   document.getElementById('tp-ph').style.display=document.getElementById('tp-projs').style.display=pr.length?'':'none';
-  const ce=T.certs.map(key=>{const b=document.querySelector(`[data-full="img/cert-${key}.jpg"]`);return b&&b.closest('.card');}).filter(Boolean);
+  const ce=[...document.querySelectorAll('#cert-ai .card, #cert-other .card')].filter(x=>(x.dataset.topics||'').split(' ').includes(k));
   fill('tp-certs',ce);
   document.getElementById('tp-ch').style.display=document.getElementById('tp-certs').style.display=ce.length?'':'none';
   observeNew(document.getElementById('topic'));

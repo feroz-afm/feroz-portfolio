@@ -9,7 +9,11 @@
     "date": "January 2025",
     "coursera_verify_id": "specialization/Q3CO83KHCM51",
     "learned": "Supervised learning (linear and logistic regression, neural networks, decision trees), unsupervised learning (clustering, anomaly detection), recommender systems, reinforcement learning, and best practices for building models.",
-    "featured": true
+    "featured": true,
+    "topic_pages": [
+      "ml",
+      "dl"
+    ]
   },
   {
     "group": "ai",
@@ -21,7 +25,10 @@
     "date": "December 2024",
     "coursera_verify_id": "DA0SZACGIDVL",
     "learned": "Linear and logistic regression, gradient descent, feature scaling and regularization.",
-    "featured": false
+    "featured": false,
+    "topic_pages": [
+      "ml"
+    ]
   },
   {
     "group": "ai",
@@ -33,7 +40,11 @@
     "date": "January 2025",
     "coursera_verify_id": "GJ5Y41AZFU34",
     "learned": "Neural networks in TensorFlow, decision trees and ensembles, and how to diagnose and improve a model.",
-    "featured": false
+    "featured": false,
+    "topic_pages": [
+      "ml",
+      "dl"
+    ]
   },
   {
     "group": "ai",
@@ -45,7 +56,10 @@
     "date": "January 2025",
     "coursera_verify_id": "USBKUSA720A3",
     "learned": "Clustering, anomaly detection, recommender systems and reinforcement learning.",
-    "featured": false
+    "featured": false,
+    "topic_pages": [
+      "ml"
+    ]
   },
   {
     "group": "ai",
@@ -57,7 +71,10 @@
     "date": "June 2026",
     "coursera_verify_id": "25F7H604CZ92",
     "learned": "OpenCV basics for working with images and video in real-time computer vision.",
-    "featured": false
+    "featured": false,
+    "topic_pages": [
+      "cv"
+    ]
   },
   {
     "group": "ai",
@@ -69,7 +86,10 @@
     "date": "February 2025",
     "coursera_verify_id": "9SBUR27FY9VP",
     "learned": "Building and evaluating machine learning models in Python with scikit-learn.",
-    "featured": false
+    "featured": false,
+    "topic_pages": [
+      "ml"
+    ]
   },
   {
     "group": "ai",
@@ -81,7 +101,10 @@
     "date": "February 2025",
     "coursera_verify_id": "KH7O7O3OX0LR",
     "learned": "Cleaning, exploring and visualizing data before modelling.",
-    "featured": false
+    "featured": false,
+    "topic_pages": [
+      "ml"
+    ]
   },
   {
     "group": "other",
@@ -93,7 +116,8 @@
     "date": "February 2025",
     "coursera_verify_id": "C3G29NJN4271",
     "learned": "Relational database design and SQL queries.",
-    "featured": false
+    "featured": false,
+    "topic_pages": []
   },
   {
     "group": "other",
@@ -105,7 +129,8 @@
     "date": "October 2024",
     "coursera_verify_id": "OLC4FJZQKZN0",
     "learned": "Server-side development basics.",
-    "featured": false
+    "featured": false,
+    "topic_pages": []
   },
   {
     "group": "other",
@@ -117,7 +142,8 @@
     "date": "October 2024",
     "coursera_verify_id": "X7HC3GEKHUGF",
     "learned": "Building web pages with HTML, CSS and JavaScript.",
-    "featured": false
+    "featured": false,
+    "topic_pages": []
   },
   {
     "group": "other",
@@ -129,7 +155,8 @@
     "date": "October 2024",
     "coursera_verify_id": "YOQE1JWHZZCC",
     "learned": "Preparing and cleaning data in Excel for analysis.",
-    "featured": false
+    "featured": false,
+    "topic_pages": []
   },
   {
     "group": "other",
@@ -141,7 +168,8 @@
     "date": "October 2024",
     "coursera_verify_id": "2OS4QI3USEC2",
     "learned": "Spreadsheet basics and formulas.",
-    "featured": false
+    "featured": false,
+    "topic_pages": []
   },
   {
     "group": "other",
@@ -153,7 +181,8 @@
     "date": "October 2024",
     "coursera_verify_id": "7X1ZH5H1OV1D",
     "learned": "The structure of a web page in HTML.",
-    "featured": false
+    "featured": false,
+    "topic_pages": []
   },
   {
     "group": "other",
@@ -165,7 +194,8 @@
     "date": "October 2024",
     "coursera_verify_id": "4IT05EECO4JJ",
     "learned": "Learning and teaching effectively online.",
-    "featured": false
+    "featured": false,
+    "topic_pages": []
   },
   {
     "group": "other",
@@ -176,6 +206,7 @@
     "date": "October – November 2026",
     "learned": "applied AI and generative AI tools for text and images.",
     "link_label": "Details and photos",
-    "link_url": "#journey"
+    "link_url": "#journey",
+    "topic_pages": []
   }
 ]
