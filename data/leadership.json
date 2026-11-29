@@ -58,7 +58,13 @@
     "title": "Treasurer, IEEE PUB Student Branch",
     "text": "Executive Panel 2025–2026. Manage financial planning, budgeting and fund allocation for technical events and student initiatives.",
     "points": [],
-    "photos": [],
+    "photos": [
+      {
+        "image": "img/ieeepub-ec-2025.jpg",
+        "thumb": "img/ieeepub-ec-2025-thumb.jpg",
+        "alt": "IEEE PUB Student Branch Executive Committee 2025–2026"
+      }
+    ],
     "buttons": []
   },
   {
