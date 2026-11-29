@@ -459,6 +459,10 @@ section.seen::before{transform:scaleX(1)}
 /* hero: the name gradient drifts, a soft coloured ring turns behind the portrait */
 .grad{background-size:200% 100%;animation:gshift 7s ease-in-out infinite alternate}
 @keyframes gshift{to{background-position:100% 0}}
+.photo-wrap{isolation:isolate}
+.photo-wrap::before{content:"";position:absolute;inset:-7% -6%;border-radius:44px;z-index:-1;pointer-events:none;opacity:.8;filter:blur(36px);
+ background:conic-gradient(from 0deg,rgba(var(--ar),.55),rgba(var(--ar2),.45),rgba(255,214,120,.55),rgba(var(--ar),.55));animation:ringspin 16s linear infinite}
+@keyframes ringspin{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
