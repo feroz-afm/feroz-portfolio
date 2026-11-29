@@ -457,6 +457,19 @@ section.seen::before{transform:scaleX(1)}
 .photo-wrap::before{content:"";position:absolute;inset:-7% -6%;border-radius:44px;z-index:-1;pointer-events:none;opacity:.8;filter:blur(36px);
  background:conic-gradient(from 0deg,rgba(var(--ar),.55),rgba(var(--ar2),.45),rgba(255,214,120,.55),rgba(var(--ar),.55));animation:ringspin 16s linear infinite}
 @keyframes ringspin{to{transform:rotate(360deg)}}
+
+/* buttons get a light sweep on hover, cards a glow under the pointer */
+.btn{overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg)}
+.btn:hover::after{animation:shine .9s ease}
+@keyframes shine{to{left:140%}}
+.card{position:relative}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),rgba(var(--ar),.13),transparent 65%)}
+.card:hover::after{opacity:1}
+
+/* section headings: a short bar grows under the title when it appears */
+.head h2::after{content:"";display:block;width:0;height:4px;border-radius:4px;margin:14px auto 0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .9s .35s cubic-bezier(.2,.7,.2,1)}
+.head.in h2::after,.head:not(.reveal) h2::after{width:64px}
 </style>
 </head>
 <body>
@@ -1131,6 +1144,9 @@ document.getElementById('cform').addEventListener('submit',e=>{
   const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');o.unobserve(e.target);}}),{threshold:.08});
   document.querySelectorAll('section').forEach(x=>o.observe(x));
 })();
+
+/* ---------- card glow follows the pointer ---------- */
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');},{passive:true});
 </script>
 </body>
 </html>
