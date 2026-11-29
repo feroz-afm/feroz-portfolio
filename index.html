@@ -507,6 +507,9 @@ section.seen::before{transform:scaleX(1)}
 .abn-photo{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:radial-gradient(circle at 50% 44%,rgba(var(--ar),.15) 0 52%,transparent 53%),linear-gradient(165deg,#fff,#e3f1ea);border:1px solid var(--line);transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease;will-change:transform}
 .abn-photo::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(var(--ar),.35) 1px,transparent 1.2px);background-size:18px 18px;opacity:.35;mix-blend-mode:multiply;pointer-events:none}
 .abn-photo img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%;mix-blend-mode:multiply}
+@media (max-width:760px){.abn{grid-template-columns:1fr;padding:14px}.abn-photo{order:-1;width:min(230px,68%);margin:0 auto}.abn pre{padding-left:0}.abn .ln{width:2em;padding-right:.8em}}
+@media (max-width:430px){.abn pre{font-size:.7rem}}
+@media (prefers-reduced-motion:reduce){.abn .caret{animation:none}.abn-photo{transform:none!important;transition:none}.abn-chip{transition:none}}
 </style>
 </head>
 <body>
