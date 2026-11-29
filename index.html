@@ -492,6 +492,21 @@ section.seen::before{transform:scaleX(1)}
 .abn pre code{display:block;font:inherit}
 .abn .cl{display:block}
 .abn .ln{display:inline-block;width:2.6em;padding-right:1.1em;text-align:right;color:var(--dim);user-select:none}
+.abn .k{color:var(--accent2-text)}
+.abn .c{color:var(--accent-text);font-weight:700}
+.abn .f{color:var(--accent);font-weight:700}
+.abn .s{color:var(--amber)}
+.abn .caret{display:inline-block;width:.5em;height:1.1em;margin-left:2px;vertical-align:-.18em;background:var(--accent);animation:abnblink 1.1s steps(1) infinite}
+@keyframes abnblink{0%,49%{opacity:1}50%,100%{opacity:0}}
+/* the code types itself in once the card is on screen (about-card.js adds .js, then .go) */
+.abn.js .cl .tx{display:inline-block;overflow:hidden;white-space:pre;vertical-align:top;width:0;border-right:2px solid transparent;box-sizing:content-box}
+.abn.js.go .cl .tx{animation:abntype var(--t,1s) steps(var(--n,10),end) var(--d,0s) forwards}
+@keyframes abntype{0%{width:0;border-right-color:transparent}1%{border-right-color:var(--accent)}99%{border-right-color:var(--accent)}100%{width:calc(var(--n,10)*1ch);border-right-color:transparent}}
+.abn.js .caret{opacity:0;animation:none}
+.abn.js.go .caret{animation:abnblink 1.1s steps(1) var(--end,0s) infinite}
+.abn-photo{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:radial-gradient(circle at 50% 44%,rgba(var(--ar),.15) 0 52%,transparent 53%),linear-gradient(165deg,#fff,#e3f1ea);border:1px solid var(--line);transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease;will-change:transform}
+.abn-photo::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(var(--ar),.35) 1px,transparent 1.2px);background-size:18px 18px;opacity:.35;mix-blend-mode:multiply;pointer-events:none}
+.abn-photo img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%;mix-blend-mode:multiply}
 </style>
 </head>
 <body>
