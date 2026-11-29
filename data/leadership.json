@@ -1,0 +1,216 @@
+[
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "2026 – 2027",
+    "title": "General Secretary, Pundra University Computer & Programming Club",
+    "text": "Executive Committee 2026–2027.",
+    "points": [],
+    "photos": [],
+    "buttons": []
+  },
+  {
+    "award": false,
+    "date_icon": "fa-solid fa-hand-holding-heart",
+    "date": "2026 · Volunteer · Regional round",
+    "title": "Volunteer, BDOAA 2026 Bogura Regional Round",
+    "text": "Volunteered at the Bogura Regional Round of the Bangladesh Olympiad on Astronomy and Astrophysics 2026, held at RDA Laboratory School and College, Bogura.",
+    "points": [
+      "**Certificate of Appreciation** from BDOAA, CASSA and Youth Buildup Community, in recognition of volunteering work at the Bogura Regional Round."
+    ],
+    "photos": [
+      {
+        "image": "img/bdoaa26-certificate.jpg",
+        "thumb": "img/bdoaa26-certificate-thumb.jpg",
+        "alt": "Certificate of Appreciation, BDOAA 2026 Bogura Regional Round"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "View certificate",
+        "icon": "fa-solid fa-certificate",
+        "style": "violet",
+        "image": "img/bdoaa26-certificate.jpg",
+        "alt": "Certificate of Appreciation, BDOAA 2026 Bogura Regional Round"
+      }
+    ]
+  },
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "Aug 2025 – Present",
+    "title": "Treasurer, IEEE PUB Student Branch",
+    "text": "Executive Panel 2025–2026. Manage financial planning, budgeting and fund allocation for technical events and student initiatives.",
+    "points": [],
+    "photos": [],
+    "buttons": []
+  },
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "2026",
+    "title": "Team Leader, PUB CSE Fest 2026 Hackathon",
+    "text": "Led \"The Penta Labours\", a five-member team.",
+    "points": [],
+    "photos": [],
+    "buttons": []
+  },
+  {
+    "award": false,
+    "date_icon": "fa-solid fa-leaf",
+    "date": "2025 · Campus Ambassador",
+    "title": "Campus Ambassador, National Eco Olympiad 2025",
+    "text": "Represented the National Eco Olympiad (NEO25) at Pundra University, organised by Growup Bangladesh, promoting environmental awareness and sustainability among students.",
+    "points": [
+      "**Skills:** student outreach and promotion, communication and public speaking, coordinating with organisers, and representing an organisation on campus.",
+      "**Certificate of Recognition** (ID 7119) for exceptional dedication and commitment as Campus Ambassador."
+    ],
+    "photos": [],
+    "buttons": [
+      {
+        "label": "View certificate",
+        "icon": "fa-solid fa-certificate",
+        "style": "violet",
+        "image": "img/neo25-certificate.jpg",
+        "alt": "Certificate of Recognition, Campus Ambassador, National Eco Olympiad 2025"
+      }
+    ]
+  },
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "Aug 2026 – Present",
+    "title": "Joint General Secretary, PUB Blood AID",
+    "text": "Blood donation organisation at Pundra University, Bogura.",
+    "points": [],
+    "photos": [],
+    "buttons": []
+  },
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "2024 – 2026",
+    "title": "Olympiad organiser",
+    "text": "Bangladesh Physics Olympiad, Bogura regional round: promoted from Volunteer (15th BdPhO 2025) to Assistant Regional Organizer (16th BdPhO 2026) and then Regional Organizer. Bangladesh Olympiad on Astronomy and Astrophysics (BDOAA): Assistant Regional Organizer and Best Volunteer (2025), Best Volunteer at the 2026 national round, now Bogura Regional Organizer.",
+    "points": [],
+    "photos": [],
+    "buttons": []
+  },
+  {
+    "award": true,
+    "date_icon": "fa-solid fa-arrow-trend-up",
+    "date": "Promoted · Assistant Regional Organizer",
+    "title": "Assistant Regional Organizer, 16th Bangladesh Physics Olympiad 2026",
+    "text": "Promoted from volunteer to Assistant Regional Organizer for the Bogura regional round and worked as a program organizer for the event.",
+    "points": [
+      "**What I did:** coordinated the volunteer team, managed exam halls and seating, handled question and answer papers, and prepared medals and certificates for the prize-giving.",
+      "**Skills:** leadership, event and program management, volunteer coordination, exam logistics, time management and communication with participants, guardians and teachers.",
+      "**Recognition:** Certificate of Appreciation from the Bangladesh Physics Olympiad Committee for contributing to organising the 16th Bangladesh Physics Olympiad 2026."
+    ],
+    "photos": [
+      {
+        "image": "img/bdpho26-hall-team.jpg",
+        "thumb": "img/bdpho26-hall-team-thumb.jpg",
+        "alt": "With the organising team in a running exam hall"
+      },
+      {
+        "image": "img/bdpho26-hall-1.jpg",
+        "thumb": "img/bdpho26-hall-1-thumb.jpg",
+        "alt": "Participants writing the 16th Bangladesh Physics Olympiad regional exam"
+      },
+      {
+        "image": "img/bdpho26-hall-2.jpg",
+        "thumb": "img/bdpho26-hall-2-thumb.jpg",
+        "alt": "Exam hall supervision during the regional round"
+      },
+      {
+        "image": "img/bdpho26-papers.jpg",
+        "thumb": "img/bdpho26-papers-thumb.jpg",
+        "alt": "Organising team with the exam paper box"
+      },
+      {
+        "image": "img/bdpho26-medals.jpg",
+        "thumb": "img/bdpho26-medals-thumb.jpg",
+        "alt": "Organising team with medals for the prize-giving"
+      },
+      {
+        "image": "img/bdpho26-certificate.jpg",
+        "thumb": "img/bdpho26-certificate-thumb.jpg",
+        "alt": "Certificate of Appreciation, 16th Bangladesh Physics Olympiad 2026"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "View certificate",
+        "icon": "fa-solid fa-certificate",
+        "style": "violet",
+        "image": "img/bdpho26-certificate.jpg",
+        "alt": "Certificate of Appreciation, 16th Bangladesh Physics Olympiad 2026"
+      }
+    ]
+  },
+  {
+    "award": false,
+    "date_icon": "fa-solid fa-hand-holding-heart",
+    "date": "2024 · Volunteer",
+    "title": "Volunteer, 15th Bangladesh Physics Olympiad 2025",
+    "text": "Bogura Regional Round, held at the Pundra University of Science & Technology campus. Received two certificates:",
+    "points": [
+      "**Certificate of Recognition** from Pundra University, for outstanding contributions and dedicated service as a volunteer, promoting excellence in science among participants.",
+      "**Certificate of Appreciation** from the Bangladesh Physics Olympiad Committee, for contributing as a volunteer to organising the 15th Bangladesh Physics Olympiad 2025."
+    ],
+    "photos": [
+      {
+        "image": "img/bdpho-banner.jpg",
+        "thumb": "img/bdpho-banner-thumb.jpg",
+        "alt": "At the Bangladesh Physics Olympiad 2025 Bogura regional round with the volunteer certificate"
+      },
+      {
+        "image": "img/bdpho-team.jpg",
+        "thumb": "img/bdpho-team-thumb.jpg",
+        "alt": "With fellow volunteers at the Physics Olympiad venue"
+      },
+      {
+        "image": "img/bdpho-certificates.jpg",
+        "thumb": "img/bdpho-certificates-thumb.jpg",
+        "alt": "Volunteers holding their certificates of appreciation"
+      },
+      {
+        "image": "img/bdpho-hall.jpg",
+        "thumb": "img/bdpho-hall-thumb.jpg",
+        "alt": "Opening ceremony in the PUB auditorium"
+      },
+      {
+        "image": "img/bdpho-crowd.jpg",
+        "thumb": "img/bdpho-crowd-thumb.jpg",
+        "alt": "Olympiad participants gathered on the PUB campus"
+      },
+      {
+        "image": "img/bdpho-cert-recognition.jpg",
+        "thumb": "img/bdpho-cert-recognition-thumb.jpg",
+        "alt": "Certificate of Recognition, volunteer, 15th Bangladesh Physics Olympiad 2025, Bogura Regional Round"
+      },
+      {
+        "image": "img/bdpho-cert-appreciation.jpg",
+        "thumb": "img/bdpho-cert-appreciation-thumb.jpg",
+        "alt": "Certificate of Appreciation from the Bangladesh Physics Olympiad Committee"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Certificate of Recognition",
+        "icon": "fa-solid fa-certificate",
+        "style": "violet",
+        "image": "img/bdpho-cert-recognition.jpg",
+        "alt": "Certificate of Recognition, 15th Bangladesh Physics Olympiad 2025"
+      },
+      {
+        "label": "Certificate of Appreciation",
+        "icon": "fa-solid fa-award",
+        "style": "ghost",
+        "image": "img/bdpho-cert-appreciation.jpg",
+        "alt": "Certificate of Appreciation, Bangladesh Physics Olympiad Committee"
+      }
+    ]
+  }
+]

@@ -29,6 +29,8 @@
       });
     },
     education: function (j) { window.EDUCATION = j; },
+    leadership: function (j) { window.LEADERSHIP = j; },
+    achievements: function (j) { window.ACHIEVEMENTS = j; },
     /*@adapters*/
   };
 

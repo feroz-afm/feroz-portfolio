@@ -21,6 +21,8 @@ function renderTimeline(el,items){
   }).join('\n');
 }
 renderTimeline(document.getElementById('tl-education'),EDUCATION);
+renderTimeline(document.getElementById('tl-leadership'),LEADERSHIP);
+renderTimeline(document.getElementById('tl-achievements'),ACHIEVEMENTS);
 /*@render*/
 /* ---------- Kaggle numbers from data/kaggle.json ---------- */
 document.querySelectorAll('[data-kg]').forEach(e=>{const v=KAGGLE[e.dataset.kg];if(v!==undefined)e.textContent=(e.dataset.prefix||'')+v});

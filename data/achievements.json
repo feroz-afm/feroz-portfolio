@@ -1,0 +1,313 @@
+[
+  {
+    "award": true,
+    "date_icon": "fa-solid fa-trophy",
+    "date": "Nov 2024 · Runner-Up",
+    "title": "Runner-Up, Hackathon, PUB CSE Fest 2024",
+    "text": "Team **Quantum_Quest** (Toufic Hasan, Md Feroz Ahmed, Akash Islam, Sabbir Hossain, Arafat Rahman), recognised for exceptional performance and innovative solutions. Organised by the Department of CSE, Pundra University of Science & Technology, 10–12 November 2024.",
+    "points": [],
+    "photos": [
+      {
+        "image": "img/hack24-trophy.jpg",
+        "thumb": "img/hack24-trophy-thumb.jpg",
+        "alt": "CSE Fest 2024 Hackathon runner-up trophy"
+      },
+      {
+        "image": "img/hack24-team.jpg",
+        "thumb": "img/hack24-team-thumb.jpg",
+        "alt": "Team Quantum_Quest at the hackathon"
+      },
+      {
+        "image": "img/hack24-selfie-1.jpg",
+        "thumb": "img/hack24-selfie-1-thumb.jpg",
+        "alt": "With the trophy at the award ceremony"
+      },
+      {
+        "image": "img/hack24-selfie-2.jpg",
+        "thumb": "img/hack24-selfie-2-thumb.jpg",
+        "alt": "Holding the runner-up trophy at the ceremony"
+      },
+      {
+        "image": "img/hack24-certificate.jpg",
+        "thumb": "img/hack24-certificate-thumb.jpg",
+        "alt": "Certificate of Achievement, Runner-Up, PUB CSE Fest 2024 Hackathon"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "View certificate",
+        "icon": "fa-solid fa-certificate",
+        "style": "violet",
+        "image": "img/hack24-certificate.jpg",
+        "alt": "Certificate of Achievement, Runner-Up, PUB CSE Fest 2024 Hackathon"
+      }
+    ]
+  },
+  {
+    "award": true,
+    "date_icon": "fa-solid fa-medal",
+    "date": "2025 · Best Volunteer",
+    "title": "Best Volunteer Award, Bangladesh Olympiad on Astronomy and Astrophysics 2025",
+    "text": "Served as Assistant Regional Organizer for the BDOAA 2025 Bogura Regional Competition at Matidali High School, Bogura, and was honoured as Best Volunteer.",
+    "points": [
+      "**Token of Appreciation (crest)** from the BDOAA Committee, for commitment and efforts to foster and nurture astronomical education in the community.",
+      "**Certificate of Appreciation** for a valuable contribution to the Bogura Regional Competition of BDOAA 2025."
+    ],
+    "photos": [
+      {
+        "image": "img/bdoaa25-crest.jpg",
+        "thumb": "img/bdoaa25-crest-thumb.jpg",
+        "alt": "Token of Appreciation crest from the BDOAA Committee"
+      },
+      {
+        "image": "img/bdoaa25-crest-desk.jpg",
+        "thumb": "img/bdoaa25-crest-desk-thumb.jpg",
+        "alt": "The BDOAA Token of Appreciation crest"
+      },
+      {
+        "image": "img/bdoaa25-certificate.jpg",
+        "thumb": "img/bdoaa25-certificate-thumb.jpg",
+        "alt": "Certificate of Appreciation, BDOAA 2025 Bogura Regional Competition"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "View certificate",
+        "icon": "fa-solid fa-certificate",
+        "style": "violet",
+        "image": "img/bdoaa25-certificate.jpg",
+        "alt": "Certificate of Appreciation, BDOAA 2025"
+      },
+      {
+        "label": "View crest",
+        "icon": "fa-solid fa-award",
+        "style": "ghost",
+        "image": "img/bdoaa25-crest.jpg",
+        "alt": "BDOAA Token of Appreciation crest"
+      }
+    ]
+  },
+  {
+    "award": true,
+    "date_icon": "fa-solid fa-star",
+    "date": "2026 · Best Volunteer · National round",
+    "title": "Best Volunteer, 9th Bangladesh Olympiad on Astronomy and Astrophysics 2026",
+    "text": "Volunteered at the national round held at the Center for Astronomy, Space Science and Astrophysics (CASSA), Independent University, Bangladesh (IUB), Dhaka, and was recognised as Best Volunteer. Working alongside the CASSA team taught me a lot about astronomy and astrophysics. I now serve as Bogura Regional Organizer.",
+    "points": [
+      "**Certificate of Appreciation** from the BDOAA Committee for dedicated service as a volunteer in organising and executing the 9th Bangladesh Olympiad on Astronomy and Astrophysics 2026 at IUB, Dhaka."
+    ],
+    "photos": [
+      {
+        "image": "img/bdoaa26-national-certificate.jpg",
+        "thumb": "img/bdoaa26-national-certificate-thumb.jpg",
+        "alt": "Certificate of Appreciation, 9th BDOAA 2026 national round at IUB"
+      },
+      {
+        "image": "img/bdoaa26-cassa.jpg",
+        "thumb": "img/bdoaa26-cassa-thumb.jpg",
+        "alt": "At the Center for Astronomy, Space Science and Astrophysics (CASSA), IUB"
+      },
+      {
+        "image": "img/bdoaa26-auditorium-selfie.jpg",
+        "thumb": "img/bdoaa26-auditorium-selfie-thumb.jpg",
+        "alt": "In the auditorium with national round participants at IUB"
+      },
+      {
+        "image": "img/bdoaa26-telescopes.jpg",
+        "thumb": "img/bdoaa26-telescopes-thumb.jpg",
+        "alt": "Telescopes at the CASSA observatory room, IUB"
+      },
+      {
+        "image": "img/bdoaa26-volunteer-room.jpg",
+        "thumb": "img/bdoaa26-volunteer-room-thumb.jpg",
+        "alt": "Volunteers and organisers preparing the national round"
+      },
+      {
+        "image": "img/bdoaa26-elevator.jpg",
+        "thumb": "img/bdoaa26-elevator-thumb.jpg",
+        "alt": "With a fellow volunteer at IUB"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "View certificate",
+        "icon": "fa-solid fa-certificate",
+        "style": "violet",
+        "image": "img/bdoaa26-national-certificate.jpg",
+        "alt": "Certificate of Appreciation, 9th BDOAA 2026 national round, IUB"
+      }
+    ]
+  },
+  {
+    "award": true,
+    "date_icon": "fa-solid fa-rocket",
+    "date": "Nov 2026 · Team Leader",
+    "title": "Team Leader, NASA Space Apps Challenge 2026",
+    "text": "AI Engineer and Project Lead of team **Cosmic Intelligence** (six members). We built **AgriShift AI**, a crop rotation decision support system that combines NASA Earth observation data with smart agriculture for healthier soil, better water use and climate resilience.",
+    "points": [
+      "**Team:** Noor-E-Jannat (research analyst), Md. Udoy Ahmed and Md Toufic Hasan (video editors), Md. Naim Babu (AI engineer and full-stack developer), Shirajum Monira Maysha (frontend developer), and me (AI engineer and project lead).",
+      "**Certificate:** \"Galactic Problem Solver\" from the 2026 NASA Space Apps Challenge, signed by Marc Kuchner, Program Scientist, for outstanding participation (14–15 November 2026)."
+    ],
+    "photos": [
+      {
+        "image": "img/nasa26-team.jpg",
+        "thumb": "img/nasa26-team-thumb.jpg",
+        "alt": "Team Cosmic Intelligence, NASA Space Apps Challenge 2026"
+      },
+      {
+        "image": "img/nasa26-certificate.jpg",
+        "thumb": "img/nasa26-certificate-thumb.jpg",
+        "alt": "Galactic Problem Solver certificate, NASA Space Apps Challenge 2026"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "View certificate",
+        "icon": "fa-solid fa-certificate",
+        "style": "violet",
+        "image": "img/nasa26-certificate.jpg",
+        "alt": "Galactic Problem Solver certificate, NASA Space Apps Challenge 2026"
+      },
+      {
+        "label": "Live app",
+        "icon": "fa-solid fa-globe",
+        "style": "",
+        "url": "https://agrishiftai.hax.com.bd/"
+      },
+      {
+        "label": "Demo video",
+        "icon": "fa-solid fa-circle-play",
+        "style": "ghost",
+        "url": "https://lnkd.in/p/gX7cAiDs"
+      }
+    ]
+  },
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "2026",
+    "title": "ICPC Asia Dhaka Regional Preliminary 2026",
+    "text": "Contestant in a three-member team representing Pundra University.",
+    "points": [],
+    "photos": [
+      {
+        "image": "img/icpc-1.jpg",
+        "thumb": "img/icpc-1-thumb.jpg",
+        "alt": "Team at the ICPC Preliminary contest"
+      },
+      {
+        "image": "img/icpc-3.jpg",
+        "thumb": "img/icpc-3-thumb.jpg",
+        "alt": "Team discussing a problem during the contest"
+      },
+      {
+        "image": "img/icpc-4.jpg",
+        "thumb": "img/icpc-4-thumb.jpg",
+        "alt": "Team working through the problem set"
+      },
+      {
+        "image": "img/icpc-2.jpg",
+        "thumb": "img/icpc-2-thumb.jpg",
+        "alt": "Reading the contest problem set"
+      }
+    ],
+    "buttons": []
+  },
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "Jun 2026",
+    "title": "AI Hackathon, DUET CSE Carnival 2026",
+    "text": "Participant, Dhaka University of Engineering & Technology (DUET), Gazipur, 27 June 2026. Certificate signed by the Organizing Secretary and the Convener of DUET CSE Carnival 2026.",
+    "points": [],
+    "photos": [
+      {
+        "image": "img/duet26-certificate.jpg",
+        "thumb": "img/duet26-certificate-thumb.jpg",
+        "alt": "Participant certificate, AI Hackathon, DUET CSE Carnival 2026"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "View certificate",
+        "icon": "fa-solid fa-certificate",
+        "style": "violet",
+        "image": "img/duet26-certificate.jpg",
+        "alt": "Participant certificate, AI Hackathon, DUET CSE Carnival 2026"
+      }
+    ]
+  },
+  {
+    "award": false,
+    "date_icon": "fa-solid fa-robot",
+    "date": "Robotics contest",
+    "title": "Line follower robot",
+    "text": "Built a two-wheel line follower with a five-member team for a robotics contest, from a parts kit to a working robot.",
+    "points": [
+      "**Hardware:** Arduino UNO, L298N dual motor driver, two IR line sensors, two geared DC motors on a 2WD acrylic chassis with a caster wheel, 2 × 18650 battery pack and power switch.",
+      "**How it works:** the IR sensors tell the Arduino whether the line is under the left or right side; the code then drives, slows or reverses each motor through the L298N to steer back onto the line.",
+      "**What I learned:** Arduino C/C++ programming, PWM speed and direction control, IR sensor calibration, breadboard wiring, power management, hardware debugging and teamwork under contest time limits."
+    ],
+    "photos": [
+      {
+        "image": "img/robot-lit.jpg",
+        "thumb": "img/robot-lit-thumb.jpg",
+        "alt": "Line follower robot with both IR sensors active"
+      },
+      {
+        "image": "img/robot-wiring.jpg",
+        "thumb": "img/robot-wiring-thumb.jpg",
+        "alt": "Arduino UNO, L298N motor driver and breadboard wiring"
+      },
+      {
+        "image": "img/robot-parts.jpg",
+        "thumb": "img/robot-parts-thumb.jpg",
+        "alt": "Parts kit: chassis, geared motors, wheels, Arduino, L298N, IR sensors and battery holder"
+      },
+      {
+        "image": "img/robot-team.jpg",
+        "thumb": "img/robot-team-thumb.jpg",
+        "alt": "The five-member team with the finished robot"
+      }
+    ],
+    "buttons": []
+  },
+  {
+    "award": false,
+    "date_icon": "",
+    "date": "2016",
+    "title": "Physics and Math Olympiad national rounds",
+    "text": "Qualified from the regional rounds.",
+    "points": [],
+    "photos": [],
+    "buttons": []
+  },
+  {
+    "award": true,
+    "date_icon": "fa-solid fa-campground",
+    "date": "2016 · Best Scout",
+    "title": "Best Scout, Gabtali Upazila, Bangladesh Scouts",
+    "text": "Scout at Gabtali Pilot High School, Bogura, through my school years, growing from new member to leader.",
+    "points": [
+      "**Path:** joined the scouts in class 6, general member in class 7, cub leader in class 8, and named Best Scout of Gabtali Upazila in 2016.",
+      "**Camps:** Upazila Scout Samabesh 2015 (20–24 December 2015, Doulatuzzaman High School, Gabtali), with a certificate from Bangladesh Scouts, Gabtali Upazila; 4th National Power Camp (2016).",
+      "**What it built:** discipline, teamwork, leading a group of younger scouts, and community service."
+    ],
+    "photos": [
+      {
+        "image": "img/scout-certificate.jpg",
+        "thumb": "img/scout-certificate-thumb.jpg",
+        "alt": "Certificate, Upazila Scout Samabesh 2015, Bangladesh Scouts, Gabtali Upazila"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "View certificate",
+        "icon": "fa-solid fa-certificate",
+        "style": "violet",
+        "image": "img/scout-certificate.jpg",
+        "alt": "Certificate, Upazila Scout Samabesh 2015, Bangladesh Scouts, Gabtali Upazila"
+      }
+    ]
+  }
+]
