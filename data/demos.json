@@ -1,0 +1,31 @@
+[
+  {
+    "title": "30 Seconds of Glory: AgriShift AI",
+    "desc": "Pick a field and get a crop rotation plan from 25 years of NASA data, in Bangla, by voice, even offline.",
+    "url": "https://lnkd.in/p/gX7cAiDs",
+    "video": "",
+    "thumb": "img/demo-agrishift-ai.jpg",
+    "live": "https://agrishiftai.hax.com.bd/"
+  },
+  {
+    "title": "License Plate Detection and OCR with YOLO",
+    "desc": "Custom Roboflow dataset, trained YOLO model, and real-time plate detection with text reading on video.",
+    "url": "https://lnkd.in/p/g6RiiBGc",
+    "video": "",
+    "thumb": "img/demo-license-plate-ocr.jpg"
+  },
+  {
+    "title": "Real-Time Vehicle Tracking and Counting",
+    "desc": "YOLO11 detection with persistent track IDs and virtual line-crossing counts for traffic video.",
+    "url": "https://lnkd.in/p/gu-JRRZ3",
+    "video": "",
+    "thumb": "img/demo-vehicle-tracking.jpg"
+  },
+  {
+    "title": "Vehicle Speed Estimation and Counting",
+    "desc": "YOLOv8 with BoT-SORT tracking, speed from line crossings, class-wise counts, CSV log and Gradio app.",
+    "url": "https://lnkd.in/p/gd-Mpbpw",
+    "video": "",
+    "thumb": "img/demo-speed-estimation.jpg"
+  }
+]

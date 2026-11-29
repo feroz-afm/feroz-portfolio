@@ -15,6 +15,13 @@
     skills: function (j) {
       window.SKILLS = j.map(function (s) { return [s.name, s.icon, (s.groups || []).join(' '), s.note || '', s.percent || 0]; });
     },
+    projects: function (j) {
+      window.PROJECTS = j.map(function (p) {
+        return { t: p.title, tag: p.tag, c: (p.groups || []).join(' '), g: p.color, i: p.icon, d: p.description, m: p.metric, s: p.stack || [],
+                 l: (p.links || []).map(function (l) { return [l.label, l.url]; }), lead: p.team_leader, note: p.note, img: p.image };
+      });
+    },
+    demos: function (j) { window.DEMOS = j; },
     /*@adapters*/
   };
 

@@ -1,0 +1,259 @@
+[
+  {
+    "title": "PUB AttendEye",
+    "tag": "Computer Vision",
+    "groups": [
+      "cv",
+      "featured"
+    ],
+    "color": "g1",
+    "icon": "fa-solid fa-user-check",
+    "description": "Face-recognition attendance platform for Pundra University with student, teacher and admin portals, a review queue and audit-logged corrections. Stores embeddings only, no photos.",
+    "metric": "Team version: liveness checks, rotating QR check-in, 94 automated tests",
+    "stack": [
+      "OpenCV YuNet + SFace",
+      "FastAPI",
+      "Next.js 15",
+      "Supabase"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/feroz-afm/Computer-Vision-Based-Smart-Attendance-System-for-Pundra-University"
+      },
+      {
+        "label": "Team repo",
+        "url": "https://github.com/naimNB/Attendeye"
+      }
+    ],
+    "team_leader": false,
+    "note": ""
+  },
+  {
+    "title": "Bangla License Plate Detection",
+    "tag": "Computer Vision · Deep Learning",
+    "groups": [
+      "cv",
+      "dl",
+      "featured"
+    ],
+    "color": "g2",
+    "icon": "fa-solid fa-car-rear",
+    "description": "YOLOv9 detector for Bangladeshi licence plates trained on 4,592 images with 24,174 boxes for 50 epochs. Collaborative project.",
+    "metric": "Precision 0.980 · Recall 0.976 · mAP@50 0.992",
+    "stack": [
+      "YOLOv9",
+      "PyTorch",
+      "Kaggle GPU"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/feroz-afm/Bangla-License-Plate-Detection-using-YOLOv9"
+      }
+    ],
+    "team_leader": false,
+    "note": ""
+  },
+  {
+    "title": "Vehicle Analytics Dashboard",
+    "tag": "Computer Vision",
+    "groups": [
+      "cv",
+      "featured"
+    ],
+    "color": "g5",
+    "icon": "fa-solid fa-chart-simple",
+    "description": "Detects and tracks cars, motorcycles, buses and trucks in traffic video and shows live class-wise counts.",
+    "metric": "",
+    "stack": [
+      "YOLO26",
+      "ByteTrack",
+      "OpenCV"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/feroz-afm/yolo26-vehicle-detection-tracking-dashboard"
+      }
+    ],
+    "team_leader": false,
+    "note": ""
+  },
+  {
+    "title": "MIRA: AI Voice Assistant",
+    "tag": "AI Engineering · AI Agent",
+    "groups": [
+      "ai",
+      "featured"
+    ],
+    "color": "g3",
+    "icon": "fa-solid fa-microphone-lines",
+    "description": "Bilingual (English and Bangla) assistant for Windows that uses Gemini function calling to manage files, search the web with Google Search grounding and operate WhatsApp Web.",
+    "metric": "Safety: face lock with password fallback, confirmation before risky actions, prompt-injection guard",
+    "stack": [
+      "Python",
+      "Gemini API",
+      "Playwright",
+      "OpenCV"
+    ],
+    "links": [],
+    "team_leader": false,
+    "note": ""
+  },
+  {
+    "title": "AgriShift AI",
+    "tag": "AI Engineering · NASA Space Apps 2026",
+    "groups": [
+      "ai",
+      "featured"
+    ],
+    "color": "g4",
+    "icon": "fa-solid fa-seedling",
+    "description": "Crop rotation decision support system built by team Cosmic Intelligence. Turns NASA POWER weather, MODIS NDVI and SoilGrids data into climate-resilient crop-rotation plans for Bangladeshi farmers. Bangla-first offline PWA with a voice assistant.",
+    "metric": "22 crops ranked across 64 districts · 2040 climate projection",
+    "stack": [
+      "React 19",
+      "Vite",
+      "Tailwind",
+      "Leaflet",
+      "Node.js"
+    ],
+    "links": [
+      {
+        "label": "Live app",
+        "url": "https://agrishiftai.hax.com.bd/"
+      },
+      {
+        "label": "Demo video",
+        "url": "https://lnkd.in/p/gX7cAiDs"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/feroz-afm/Agrishift-AI"
+      }
+    ],
+    "team_leader": true,
+    "note": ""
+  },
+  {
+    "title": "Brain Tumor MRI Classification",
+    "tag": "Deep Learning",
+    "groups": [
+      "dl",
+      "featured"
+    ],
+    "color": "g2",
+    "icon": "fa-solid fa-brain",
+    "description": "CNN that classifies brain MRI scans into tumor types. My most-voted Kaggle notebook.",
+    "metric": "47 upvotes on Kaggle",
+    "stack": [
+      "CNN",
+      "TensorFlow / Keras",
+      "Medical imaging"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/feroz-afm/Brain-Tumor-Classificaion-CNN-"
+      },
+      {
+        "label": "Kaggle",
+        "url": "https://www.kaggle.com/mdferozahmedafm/code"
+      }
+    ],
+    "team_leader": false,
+    "note": ""
+  },
+  {
+    "title": "Scientific Image Forgery Detection",
+    "tag": "Deep Learning · Computer Vision",
+    "groups": [
+      "dl",
+      "cv"
+    ],
+    "color": "g2",
+    "icon": "fa-solid fa-magnifying-glass",
+    "description": "Segments copy-move forgeries in biomedical research images (Kaggle competition).",
+    "metric": "27 upvotes on Kaggle",
+    "stack": [
+      "Segmentation",
+      "PyTorch"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/feroz-afm/Scientific-Image-Forgery-Detection"
+      }
+    ],
+    "team_leader": false,
+    "note": ""
+  },
+  {
+    "title": "Hull Tactical Market Prediction",
+    "tag": "Machine Learning · Kaggle",
+    "groups": [
+      "ml"
+    ],
+    "color": "g3",
+    "icon": "fa-solid fa-chart-line",
+    "description": "Market return prediction and allocation strategy for a Kaggle code competition.",
+    "metric": "43 upvotes on Kaggle",
+    "stack": [
+      "Time series",
+      "LightGBM"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/feroz-afm/Hull-Tactical-Market-Prediction-Strategy"
+      }
+    ],
+    "team_leader": false,
+    "note": ""
+  },
+  {
+    "title": "Mental Health Prediction",
+    "tag": "Machine Learning",
+    "groups": [
+      "ml"
+    ],
+    "color": "g2",
+    "icon": "fa-solid fa-heart-pulse",
+    "description": "Ensemble of boosted models for mental health risk prediction.",
+    "metric": "35 upvotes on Kaggle",
+    "stack": [
+      "XGBoost",
+      "CatBoost",
+      "Ensembling"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/feroz-afm/Mental-Health-Prediction-with-Ensemble-Models"
+      }
+    ],
+    "team_leader": false,
+    "note": ""
+  },
+  {
+    "title": "Line Follower Robot",
+    "tag": "Robotics · Contest",
+    "groups": [
+      "sw"
+    ],
+    "color": "g3",
+    "icon": "fa-solid fa-robot",
+    "description": "Two-wheel robot built with a five-member team for a robotics contest. Two IR sensors read the track and an Arduino UNO steers two geared DC motors through an L298N driver.",
+    "metric": "Learned: Arduino C/C++, PWM motor control, IR sensor calibration, wiring and power management",
+    "stack": [
+      "Arduino UNO",
+      "L298N",
+      "IR sensors",
+      "C/C++"
+    ],
+    "links": [],
+    "team_leader": false,
+    "note": "Robotics contest"
+  }
+]

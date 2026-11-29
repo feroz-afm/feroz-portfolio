@@ -4,19 +4,6 @@
    the quotes, save, and re-upload. You do not need to touch index.html.
    ===================================================================== */
 
-/* ---------- Demo videos ----------
-   title / desc: what the demo shows. url: the LinkedIn (or YouTube) post.
-   video: optional — put an .mp4 file in the folder and write its name here
-   (for example "attendeye-demo.mp4") to play it directly on the site.
-   thumb: optional cover picture for the card, e.g. "img/my-demo.jpg"
-   (a screenshot from the video, saved in the img folder). */
-const DEMOS = [
-  { title: "30 Seconds of Glory: AgriShift AI", desc: "Pick a field and get a crop rotation plan from 25 years of NASA data, in Bangla, by voice, even offline.", url: "https://lnkd.in/p/gX7cAiDs", video: "", thumb: "img/demo-agrishift-ai.jpg", live: "https://agrishiftai.hax.com.bd/" },
-  { title: "License Plate Detection and OCR with YOLO", desc: "Custom Roboflow dataset, trained YOLO model, and real-time plate detection with text reading on video.", url: "https://lnkd.in/p/g6RiiBGc", video: "", thumb: "img/demo-license-plate-ocr.jpg" },
-  { title: "Real-Time Vehicle Tracking and Counting", desc: "YOLO11 detection with persistent track IDs and virtual line-crossing counts for traffic video.", url: "https://lnkd.in/p/gu-JRRZ3", video: "", thumb: "img/demo-vehicle-tracking.jpg" },
-  { title: "Vehicle Speed Estimation and Counting", desc: "YOLOv8 with BoT-SORT tracking, speed from line crossings, class-wise counts, CSV log and Gradio app.", url: "https://lnkd.in/p/gd-Mpbpw", video: "", thumb: "img/demo-speed-estimation.jpg" },
-];
-
 /* ---------- Certificates ----------
    group: "ai" = shown first and highlighted (AI / ML / computer vision); "other" = the rest.
    verify: the Coursera verification code (the part after /verify/). img: file name in img/ (cert-NAME.jpg and cert-NAME-thumb.jpg).
@@ -52,59 +39,3 @@ const CERTS = [
     learned:"Learning and teaching effectively online." },
 ];
 
-/* ---------- 4. Projects ----------
-   t = title, tag = small label, c = categories (cv dl ai ml sw; cv, dl and ml also
-   decide which of the Computer Vision, Deep Learning and ML pages shows the project),
-   g = header colour g1..g5, i = icon, d = description,
-   m = highlight box (optional), s = tech tags, l = buttons [["GitHub","url"],["Kaggle","url"]],
-   lead: true shows a "Team leader" badge, img = photo for the card header,
-   note = label shown when there are no links. Newest or best projects go first. */
-const PROJECTS = [
-  {t:"PUB AttendEye",tag:"Computer Vision",c:"cv featured",g:"g1",i:"fa-solid fa-user-check",
-   d:"Face-recognition attendance platform for Pundra University with student, teacher and admin portals, a review queue and audit-logged corrections. Stores embeddings only, no photos.",
-   m:"Team version: liveness checks, rotating QR check-in, 94 automated tests",
-   s:["OpenCV YuNet + SFace","FastAPI","Next.js 15","Supabase"],
-   l:[["GitHub","https://github.com/feroz-afm/Computer-Vision-Based-Smart-Attendance-System-for-Pundra-University"],["Team repo","https://github.com/naimNB/Attendeye"]]},
-  {t:"Bangla License Plate Detection",tag:"Computer Vision · Deep Learning",c:"cv dl featured",g:"g2",i:"fa-solid fa-car-rear",
-   d:"YOLOv9 detector for Bangladeshi licence plates trained on 4,592 images with 24,174 boxes for 50 epochs. Collaborative project.",
-   m:"Precision 0.980 · Recall 0.976 · mAP@50 0.992",
-   s:["YOLOv9","PyTorch","Kaggle GPU"],
-   l:[["GitHub","https://github.com/feroz-afm/Bangla-License-Plate-Detection-using-YOLOv9"]]},
-  {t:"Vehicle Analytics Dashboard",tag:"Computer Vision",c:"cv featured",g:"g5",i:"fa-solid fa-chart-simple",
-   d:"Detects and tracks cars, motorcycles, buses and trucks in traffic video and shows live class-wise counts.",
-   s:["YOLO26","ByteTrack","OpenCV"],
-   l:[["GitHub","https://github.com/feroz-afm/yolo26-vehicle-detection-tracking-dashboard"]]},
-  {t:"MIRA: AI Voice Assistant",tag:"AI Engineering · AI Agent",c:"ai featured",g:"g3",i:"fa-solid fa-microphone-lines",
-   d:"Bilingual (English and Bangla) assistant for Windows that uses Gemini function calling to manage files, search the web with Google Search grounding and operate WhatsApp Web.",
-   m:"Safety: face lock with password fallback, confirmation before risky actions, prompt-injection guard",
-   s:["Python","Gemini API","Playwright","OpenCV"],l:[]},
-  {t:"AgriShift AI",tag:"AI Engineering · NASA Space Apps 2026",c:"ai featured",g:"g4",i:"fa-solid fa-seedling",lead:true,
-   d:"Crop rotation decision support system built by team Cosmic Intelligence. Turns NASA POWER weather, MODIS NDVI and SoilGrids data into climate-resilient crop-rotation plans for Bangladeshi farmers. Bangla-first offline PWA with a voice assistant.",
-   m:"22 crops ranked across 64 districts · 2040 climate projection",
-   s:["React 19","Vite","Tailwind","Leaflet","Node.js"],
-   l:[["Live app","https://agrishiftai.hax.com.bd/"],["Demo video","https://lnkd.in/p/gX7cAiDs"],["GitHub","https://github.com/feroz-afm/Agrishift-AI"]]},
-  {t:"Brain Tumor MRI Classification",tag:"Deep Learning",c:"dl featured",g:"g2",i:"fa-solid fa-brain",
-   d:"CNN that classifies brain MRI scans into tumor types. My most-voted Kaggle notebook.",
-   m:"47 upvotes on Kaggle",
-   s:["CNN","TensorFlow / Keras","Medical imaging"],
-   l:[["GitHub","https://github.com/feroz-afm/Brain-Tumor-Classificaion-CNN-"],["Kaggle","https://www.kaggle.com/mdferozahmedafm/code"]]},
-  {t:"Scientific Image Forgery Detection",tag:"Deep Learning · Computer Vision",c:"dl cv",g:"g2",i:"fa-solid fa-magnifying-glass",
-   d:"Segments copy-move forgeries in biomedical research images (Kaggle competition).",
-   m:"27 upvotes on Kaggle",
-   s:["Segmentation","PyTorch"],
-   l:[["GitHub","https://github.com/feroz-afm/Scientific-Image-Forgery-Detection"]]},
-  {t:"Hull Tactical Market Prediction",tag:"Machine Learning · Kaggle",c:"ml",g:"g3",i:"fa-solid fa-chart-line",
-   d:"Market return prediction and allocation strategy for a Kaggle code competition.",
-   m:"43 upvotes on Kaggle",
-   s:["Time series","LightGBM"],
-   l:[["GitHub","https://github.com/feroz-afm/Hull-Tactical-Market-Prediction-Strategy"]]},
-  {t:"Mental Health Prediction",tag:"Machine Learning",c:"ml",g:"g2",i:"fa-solid fa-heart-pulse",
-   d:"Ensemble of boosted models for mental health risk prediction.",
-   m:"35 upvotes on Kaggle",
-   s:["XGBoost","CatBoost","Ensembling"],
-   l:[["GitHub","https://github.com/feroz-afm/Mental-Health-Prediction-with-Ensemble-Models"]]},
-  {t:"Line Follower Robot",tag:"Robotics · Contest",c:"sw",g:"g3",i:"fa-solid fa-robot",note:"Robotics contest",
-   d:"Two-wheel robot built with a five-member team for a robotics contest. Two IR sensors read the track and an Arduino UNO steers two geared DC motors through an L298N driver.",
-   m:"Learned: Arduino C/C++, PWM motor control, IR sensor calibration, wiring and power management",
-   s:["Arduino UNO","L298N","IR sensors","C/C++"],l:[]},
-];
