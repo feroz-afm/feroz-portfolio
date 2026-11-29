@@ -266,6 +266,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(var(--bgr),.8
 .gallery .thumb img{transition:transform .5s ease,filter .3s ease}
 .gallery .thumb:hover img{transform:scale(1.05);filter:brightness(1.08)}
 .gallery[data-n="1"] .thumb{grid-column:span 6;aspect-ratio:16/9}
+.gallery[data-n="1"]{width:min(100%,520px)}
+.gallery[data-n="1"] .thumb{aspect-ratio:auto}
+.gallery[data-n="1"] .thumb img{height:auto;max-height:520px;object-fit:contain}
 .gallery[data-n="3"] .thumb:first-child{grid-column:span 6;aspect-ratio:2/1}
 .gallery[data-n="5"] .thumb:nth-child(n+3){grid-column:span 2}
 .gallery .thumb.gx{display:none}
