@@ -434,10 +434,17 @@ html{scrollbar-color:rgba(var(--ar),.55) var(--bg2)}
 /* ---------- animated page background (fixed behind everything) ---------- */
 .bgfx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
 main,section,header.hero,footer{position:relative;z-index:1}
+.bgfx .gl{position:absolute;border-radius:50%;filter:blur(86px);opacity:.95;will-change:transform}
+.bgfx .gl1{width:52vw;height:52vw;left:-14vw;top:-16vw;background:radial-gradient(circle,rgba(110,222,180,.50),transparent 66%);animation:gd1 19s ease-in-out infinite alternate}
+.bgfx .gl2{width:46vw;height:46vw;right:-14vw;top:18vh;background:radial-gradient(circle,rgba(255,214,120,.46),transparent 66%);animation:gd2 23s ease-in-out infinite alternate}
+.bgfx .gl3{width:40vw;height:40vw;left:24vw;bottom:-20vw;background:radial-gradient(circle,rgba(255,170,205,.48),transparent 66%);animation:gd3 21s ease-in-out infinite alternate}
+@keyframes gd1{to{transform:translate(16vw,12vh) scale(1.2)}}
+@keyframes gd2{to{transform:translate(-14vw,-8vh) scale(.82)}}
+@keyframes gd3{to{transform:translate(-18vw,-14vh) scale(1.3)}}
 </style>
 </head>
 <body>
-<div class="bgfx" aria-hidden="true"></div>
+<div class="bgfx" aria-hidden="true"><i class="gl gl1"></i><i class="gl gl2"></i><i class="gl gl3"></i></div>
 
 <nav>
   <div class="wrap nav-in">
