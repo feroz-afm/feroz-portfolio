@@ -11,14 +11,14 @@
 <script defer src="fontawesome.min.js"></script>
 <style>
 :root{
-  --bg:#060a13; --bg2:#0a1020; --card:#0f1729; --card2:#142036; --line:#1f2d47;
-  --text:#e9edf7; --muted:#9aa4bf; --dim:#6d7795;
-  --accent:#22d3ee; --accent-dark:#0e7490; --accent2:#8b5cf6; --accent2-dark:#5b21b6; --amber:#fbbf24; --ink:#04161d;
+  --bg:#f2f8f4; --bg2:#e8f1ec; --card:#ffffff; --card2:#f3f8f5; --line:#d6e3db;
+  --text:#14151a; --muted:#454b5a; --dim:#6b7180;
+  --accent:#0b8a68; --accent-dark:#066048; --accent2:#e0568a; --accent2-dark:#9e2c5a; --amber:#b45309; --ink:#ffffff;
   --ok:#22c55e; --radius:16px;
   /* colours the rest of the CSS reads, so a palette change only touches this block */
-  --ar:34,211,238; --ar2:139,92,246; --ar3:148,197,255; --bgr:8,13,24;
-  --accent-light:#67e8f9; --accent-text:#a5f3fc; --accent2-text:#c4b5fd;
-  --chip:#0f1424; --fb:#151b2e; --line2:#2c3656; --sh:#0b0f1c; --sh2:#03060d; --frame-bg:#e9f6ff;
+  --ar:11,138,104; --ar2:224,86,138; --ar3:0,0,0; --bgr:242,248,244;
+  --accent-light:#0b8a68; --accent-text:#0a6a50; --accent2-text:#a8305f;
+  --chip:#eef4f0; --fb:#ffffff; --line2:#d3ddd7; --sh:#cfdcd4; --sh2:rgba(20,20,30,.16); --frame-bg:#f4f9f6;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -401,6 +401,29 @@ footer{padding:34px 0;border-top:1px solid var(--line);color:var(--dim);font-siz
 .links a.active,.nav-cta.active{color:#fff;background:rgba(var(--ar),.14)}
 .btn.nav-cta.active{background:var(--accent);color:#06101f}
 @media (prefers-reduced-motion:reduce){.pg.enter{animation:none}}
+
+/* ---------- light mint palette: things that were written for a dark page ---------- */
+.hero{background:none}
+.alt{background:rgba(255,255,255,.55)}
+.g1{background:linear-gradient(135deg,var(--accent-dark),var(--accent))}
+.g2{background:linear-gradient(135deg,var(--accent2-dark),var(--accent2))}
+.g3{background:linear-gradient(135deg,#f59e0b,var(--accent))}
+.g4{background:linear-gradient(135deg,var(--accent2-dark),var(--accent))}
+.g5{background:linear-gradient(135deg,var(--accent-dark),var(--accent2))}
+.demo-media{background:linear-gradient(135deg,var(--accent-dark),#1f3b33)}
+.cp-ic{background:linear-gradient(135deg,#fbbf24,var(--accent));box-shadow:0 5px 0 var(--accent-dark)}
+.btn.ghost,.soc{background:#fff;--d:var(--sh);border-color:var(--line2);color:var(--text)}
+.chip{background:#fff;color:var(--text);border-color:var(--line);box-shadow:0 8px 24px rgba(20,20,30,.12)}
+nav{background:rgba(var(--bgr),.86);border-bottom-color:rgba(0,0,0,.07)}
+@media (min-width:1281px){nav.scrolled .nav-in{background:rgba(255,255,255,.86);border-color:rgba(0,0,0,.08);box-shadow:0 14px 44px rgba(20,20,30,.12)}}
+.grad{background:linear-gradient(90deg,var(--accent-text),var(--accent) 50%,var(--accent2-text));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{background:#fff;border-color:rgba(var(--ar),.45);color:var(--accent-text);box-shadow:0 4px 14px rgba(20,20,30,.06)}
+.role b,.spec-list b,.cert-intro b,.cert .learn b{color:var(--text)}
+.links a{color:#454b5a}
+.links a.active{color:var(--accent-text);background:rgba(var(--ar),.12)}
+.tags span{color:#3e4452}
+.eyebrow,.spec-title{color:var(--accent-text)}
+.hero p,.head p{color:#3f4553}
 </style>
 </head>
 <body>
