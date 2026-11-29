@@ -480,6 +480,11 @@ section.seen::before{transform:scaleX(1)}
 /* lighter on phones and touch screens, and calm for people who ask for less motion */
 @media (max-width:700px){.bgfx .gl{filter:blur(56px)}.bgfx .vl i:nth-child(n+4){display:none}.photo-wrap::before{filter:blur(26px)}}
 @media (hover:none){.bgfx .spot{display:none}}
+@media (prefers-reduced-motion:reduce){
+  .grain,.bgfx .gl,.grad,.photo-wrap::before,.btn:hover::after{animation:none!important}
+  section+section::before{transform:scaleX(1);transition:none}
+  .head h2::after{width:64px;transition:none}
+}
 </style>
 </head>
 <body>
