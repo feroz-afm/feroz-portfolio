@@ -261,7 +261,7 @@ content:
             label: "Photo"
             type: image
           - name: thumb
-            label: "Small version (optional)"
+            label: "Small version (optional, about 420 px wide)"
             type: image
           - name: alt
             label: "Description of the photo"
@@ -323,7 +323,7 @@ content:
             label: "Photo"
             type: image
           - name: thumb
-            label: "Small version (optional)"
+            label: "Small version (optional, about 420 px wide)"
             type: image
           - name: alt
             label: "Description of the photo"
@@ -385,7 +385,7 @@ content:
             label: "Photo"
             type: image
           - name: thumb
-            label: "Small version (optional)"
+            label: "Small version (optional, about 420 px wide)"
             type: image
           - name: alt
             label: "Description of the photo"
