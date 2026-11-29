@@ -4,6 +4,13 @@
   'use strict';
 
   var adapters = {
+    profile: function (j) {
+      window.PROFILE = { name: j.name, email: j.email, phoneDisplay: j.phone_display, phoneIntl: j.phone_international, location: j.location, cv: j.cv_file, socials: j.socials };
+      window.SPECIALTIES = j.specialties;
+      window.GITHUB_USER = j.github_user;
+      window.GITHUB_SHOW = j.github_show;
+      window.GITHUB_HIDE = j.github_hidden;
+    },
     /*@adapters*/
   };
 

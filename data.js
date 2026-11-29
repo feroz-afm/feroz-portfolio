@@ -4,42 +4,10 @@
    the quotes, save, and re-upload. You do not need to touch index.html.
    ===================================================================== */
 
-/* ---------- 1. Contact details and social links ----------
-   To remove a link, delete its line. To add one, copy a line and change it.
-   Icons come from https://fontawesome.com/icons (free icons). */
-const PROFILE = {
-  name: "Md Feroz Ahmed",
-  email: "ferozahmedafm@gmail.com",
-  phoneDisplay: "+880 1794 525185",
-  phoneIntl: "8801794525185",          // used for the WhatsApp link, digits only
-  location: "Bogura, Bangladesh (UTC+6)",
-  cv: "Md_Feroz_Ahmed_CV.pdf",         // replace the PDF file with the same name to update your CV
-  socials: [
-    { label: "GitHub",   icon: "fa-brands fa-github",      url: "https://github.com/feroz-afm" },
-    { label: "LinkedIn", icon: "fa-brands fa-linkedin-in", url: "https://www.linkedin.com/in/md-feroz-ahmed-8126b53aa/" },
-    { label: "Kaggle",   icon: "fa-brands fa-kaggle",      url: "https://www.kaggle.com/mdferozahmedafm" },
-    { label: "Codeforces", icon: "fa-solid fa-chart-column", url: "https://codeforces.com/profile/feroz_cse" },
-    { label: "Facebook", icon: "fa-brands fa-facebook-f",  url: "https://www.facebook.com/feroz.ahmed.01/" },
-    { label: "Telegram", icon: "fa-brands fa-telegram",    url: "https://t.me/feroz_ahmed_afm" },
-    { label: "WhatsApp", icon: "fa-brands fa-whatsapp",    url: "https://wa.me/8801794525185" },
-    { label: "Coursera", icon: "fa-solid fa-graduation-cap", url: "https://www.coursera.org/learner/feroz-afm-01" },
-  ],
-};
-
 /* ---------- Kaggle numbers ----------
    Kaggle has no public feed, so update these numbers by hand when your profile changes.
    Every place on the site that shows them reads from here. */
 const KAGGLE = { rank: 469, total: "57,237", best: 433, notebooks: 56, medals: 22, datasets: 24, upvotes: 745, competitions: 13, updated: "November 2026" };
-
-/* ---------- GitHub live feed ----------
-   The "Latest on GitHub" strip loads your newest public repositories by itself every
-   time someone opens the site. Change GITHUB_SHOW to show more or fewer cards. */
-const GITHUB_USER = "feroz-afm";
-const GITHUB_SHOW = 6;
-const GITHUB_HIDE = ["feroz-afm", "feroz-portfolio"]; // repositories to leave out of the strip
-
-/* ---------- 2. "Specialized in" line under your name ---------- */
-const SPECIALTIES = ["Computer Vision","Deep Learning","Generative AI"];
 
 /* ---------- Demo videos ----------
    title / desc: what the demo shows. url: the LinkedIn (or YouTube) post.

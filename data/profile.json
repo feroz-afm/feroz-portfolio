@@ -1,0 +1,61 @@
+{
+  "name": "Md Feroz Ahmed",
+  "email": "ferozahmedafm@gmail.com",
+  "phone_display": "+880 1794 525185",
+  "phone_international": "8801794525185",
+  "location": "Bogura, Bangladesh (UTC+6)",
+  "cv_file": "Md_Feroz_Ahmed_CV.pdf",
+  "specialties": [
+    "Computer Vision",
+    "Deep Learning",
+    "Generative AI"
+  ],
+  "github_user": "feroz-afm",
+  "github_show": 6,
+  "github_hidden": [
+    "feroz-afm",
+    "feroz-portfolio"
+  ],
+  "socials": [
+    {
+      "label": "GitHub",
+      "icon": "fa-brands fa-github",
+      "url": "https://github.com/feroz-afm"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "fa-brands fa-linkedin-in",
+      "url": "https://www.linkedin.com/in/md-feroz-ahmed-8126b53aa/"
+    },
+    {
+      "label": "Kaggle",
+      "icon": "fa-brands fa-kaggle",
+      "url": "https://www.kaggle.com/mdferozahmedafm"
+    },
+    {
+      "label": "Codeforces",
+      "icon": "fa-solid fa-chart-column",
+      "url": "https://codeforces.com/profile/feroz_cse"
+    },
+    {
+      "label": "Facebook",
+      "icon": "fa-brands fa-facebook-f",
+      "url": "https://www.facebook.com/feroz.ahmed.01/"
+    },
+    {
+      "label": "Telegram",
+      "icon": "fa-brands fa-telegram",
+      "url": "https://t.me/feroz_ahmed_afm"
+    },
+    {
+      "label": "WhatsApp",
+      "icon": "fa-brands fa-whatsapp",
+      "url": "https://wa.me/8801794525185"
+    },
+    {
+      "label": "Coursera",
+      "icon": "fa-solid fa-graduation-cap",
+      "url": "https://www.coursera.org/learner/feroz-afm-01"
+    }
+  ]
+}
