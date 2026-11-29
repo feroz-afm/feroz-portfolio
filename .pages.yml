@@ -224,3 +224,236 @@ content:
         label: "Also show on these pages"
         description: "Any of: ml, dl, cv"
         list: true
+  - name: education
+    label: Education
+    type: file
+    path: data/education.json
+    format: json
+    list: true
+    fields:
+      - name: date
+        label: "Date text"
+        description: "For example Nov 2024 · Runner-Up"
+      - name: date_icon
+        label: "Icon before the date (optional)"
+        description: "Font Awesome class, for example fa-solid fa-trophy"
+      - name: title
+        label: "Title"
+      - name: text
+        label: "Text"
+        type: text
+        description: "**bold** makes bold text"
+      - name: award
+        label: "Gold style (for awards)"
+        type: boolean
+      - name: points
+        label: "Bullet points"
+        type: text
+        description: "One bullet per entry. **bold** makes bold text"
+        list: true
+      - name: photos
+        label: "Photos"
+        type: object
+        description: "Photos open in a viewer when tapped"
+        list: true
+        fields:
+          - name: image
+            label: "Photo"
+            type: image
+          - name: thumb
+            label: "Small version (optional)"
+            type: image
+          - name: alt
+            label: "Description of the photo"
+      - name: buttons
+        label: "Buttons"
+        type: object
+        description: "Fill Image to open a certificate viewer, or Link to open a web page"
+        list: true
+        fields:
+          - name: label
+            label: "Button text"
+          - name: icon
+            label: "Icon"
+            description: "Font Awesome class, for example fa-solid fa-certificate"
+          - name: style
+            label: "Style"
+            description: "violet, ghost, or empty"
+          - name: image
+            label: "Certificate image"
+            type: image
+          - name: alt
+            label: "Image description"
+          - name: url
+            label: "Link"
+  - name: leadership
+    label: Leadership
+    type: file
+    path: data/leadership.json
+    format: json
+    list: true
+    fields:
+      - name: date
+        label: "Date text"
+        description: "For example Nov 2024 · Runner-Up"
+      - name: date_icon
+        label: "Icon before the date (optional)"
+        description: "Font Awesome class, for example fa-solid fa-trophy"
+      - name: title
+        label: "Title"
+      - name: text
+        label: "Text"
+        type: text
+        description: "**bold** makes bold text"
+      - name: award
+        label: "Gold style (for awards)"
+        type: boolean
+      - name: points
+        label: "Bullet points"
+        type: text
+        description: "One bullet per entry. **bold** makes bold text"
+        list: true
+      - name: photos
+        label: "Photos"
+        type: object
+        description: "Photos open in a viewer when tapped"
+        list: true
+        fields:
+          - name: image
+            label: "Photo"
+            type: image
+          - name: thumb
+            label: "Small version (optional)"
+            type: image
+          - name: alt
+            label: "Description of the photo"
+      - name: buttons
+        label: "Buttons"
+        type: object
+        description: "Fill Image to open a certificate viewer, or Link to open a web page"
+        list: true
+        fields:
+          - name: label
+            label: "Button text"
+          - name: icon
+            label: "Icon"
+            description: "Font Awesome class, for example fa-solid fa-certificate"
+          - name: style
+            label: "Style"
+            description: "violet, ghost, or empty"
+          - name: image
+            label: "Certificate image"
+            type: image
+          - name: alt
+            label: "Image description"
+          - name: url
+            label: "Link"
+  - name: achievements
+    label: Achievements
+    type: file
+    path: data/achievements.json
+    format: json
+    list: true
+    fields:
+      - name: date
+        label: "Date text"
+        description: "For example Nov 2024 · Runner-Up"
+      - name: date_icon
+        label: "Icon before the date (optional)"
+        description: "Font Awesome class, for example fa-solid fa-trophy"
+      - name: title
+        label: "Title"
+      - name: text
+        label: "Text"
+        type: text
+        description: "**bold** makes bold text"
+      - name: award
+        label: "Gold style (for awards)"
+        type: boolean
+      - name: points
+        label: "Bullet points"
+        type: text
+        description: "One bullet per entry. **bold** makes bold text"
+        list: true
+      - name: photos
+        label: "Photos"
+        type: object
+        description: "Photos open in a viewer when tapped"
+        list: true
+        fields:
+          - name: image
+            label: "Photo"
+            type: image
+          - name: thumb
+            label: "Small version (optional)"
+            type: image
+          - name: alt
+            label: "Description of the photo"
+      - name: buttons
+        label: "Buttons"
+        type: object
+        description: "Fill Image to open a certificate viewer, or Link to open a web page"
+        list: true
+        fields:
+          - name: label
+            label: "Button text"
+          - name: icon
+            label: "Icon"
+            description: "Font Awesome class, for example fa-solid fa-certificate"
+          - name: style
+            label: "Style"
+            description: "violet, ghost, or empty"
+          - name: image
+            label: "Certificate image"
+            type: image
+          - name: alt
+            label: "Image description"
+          - name: url
+            label: "Link"
+  - name: about
+    label: About and research
+    type: file
+    path: data/about.json
+    format: json
+    fields:
+      - name: heading
+        label: "About heading"
+      - name: paragraphs
+        label: "About paragraphs"
+        type: text
+        description: "**bold** makes bold text. {kaggle.rank} {kaggle.total} {kaggle.notebooks} {kaggle.datasets} {kaggle.competitions} show the numbers from Kaggle numbers."
+        list: true
+      - name: facts
+        label: "Fact cards"
+        type: object
+        list: true
+        fields:
+          - name: icon
+            label: "Icon"
+          - name: label
+            label: "Small label"
+          - name: value
+            label: "Value"
+      - name: focus
+        label: "Focus cards"
+        type: object
+        list: true
+        fields:
+          - name: icon
+            label: "Icon"
+          - name: title
+            label: "Title"
+          - name: text
+            label: "Text"
+            type: text
+      - name: research_heading
+        label: "Research heading"
+      - name: research_tags
+        label: "Research interests"
+        type: object
+        list: true
+        fields:
+          - name: icon
+            label: "Icon"
+          - name: label
+            label: "Label"
