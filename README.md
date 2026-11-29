@@ -42,3 +42,5 @@ Live site: https://feroz-portfolio-h82y.vercel.app/
 The look is a light mint palette. Every colour the page uses is read from the `:root` block at the top of the `<style>` in `index.html`, so a new palette only means changing that block (`--accent`, `--accent2`, `--bg`, the `--ar` / `--ar2` colour triplets, and so on).
 
 The moving background sits in the `.bgfx` layer: three slow glows (`.gl1`, `.gl2`, `.gl3`, their colours are set in the CSS right below `/* animated page background */`), thin vertical lines and a soft light that follows the pointer. Film grain is its own element (`.grain`).
+
+Phones get a lighter version of the background, and people who ask their system for reduced motion get no movement at all.
