@@ -1,0 +1,36 @@
+/* Loads the JSON files in /data, turns them into the objects the page code uses, then starts app.js.
+   Edit the files in /data (by hand or through Pages CMS); this file only needs a change when a new data file is added. */
+(function () {
+  'use strict';
+
+  var adapters = {
+    /*@adapters*/
+  };
+
+  function fail(err) {
+    if (window.console) console.error('Could not load the site data:', err);
+    var box = document.createElement('div');
+    box.setAttribute('role', 'alert');
+    box.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:200;padding:12px 16px;border-radius:12px;background:#fff;border:1px solid #d6e3db;color:#14151a;font:600 14px/1.4 system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.15)';
+    box.textContent = 'Some content could not be loaded. Please refresh the page.';
+    document.body.appendChild(box);
+  }
+
+  function start() {
+    var s = document.createElement('script');
+    s.src = 'app.js';
+    document.body.appendChild(s);
+  }
+
+  var names = Object.keys(adapters);
+  Promise.all(names.map(function (n) {
+    return fetch('data/' + n + '.json').then(function (r) {
+      if (!r.ok) throw new Error('data/' + n + '.json: ' + r.status);
+      return r.json();
+    }).then(function (json) { return [n, json]; });
+  })).then(function (all) {
+    all.forEach(function (p) { adapters[p[0]](p[1]); });
+    document.dispatchEvent(new Event('site-data-ready'));
+    start();
+  }).catch(fail);
+})();
