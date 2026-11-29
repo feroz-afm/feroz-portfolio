@@ -479,6 +479,19 @@ section.seen::before{transform:scaleX(1)}
   section+section::before{transform:scaleX(1);transition:none}
   .head h2::after{width:64px;transition:none}
 }
+
+/* ---------- About card: code window, portrait and contact chips, built in HTML so it stays sharp ---------- */
+.abn{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:clamp(18px,3vw,34px);align-items:center;margin:0 0 34px;padding:clamp(16px,2.6vw,28px);border-radius:22px;background:linear-gradient(135deg,#fff,var(--card2));border:1px solid var(--line);box-shadow:0 18px 50px var(--sh)}
+.abn-main{display:flex;flex-direction:column;gap:16px;min-width:0}
+.abn-code{border-radius:14px;background:#fff;border:1px solid var(--line);overflow:hidden;box-shadow:0 8px 24px rgba(20,20,30,.06)}
+.abn-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--card2);font:600 .78rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--dim)}
+.abn-bar i{width:11px;height:11px;border-radius:50%;background:#ef6b6b}
+.abn-bar i:nth-child(2){background:#f2b84b}.abn-bar i:nth-child(3){background:#4cc38a}
+.abn-bar span{margin-left:8px}
+.abn pre{margin:0;padding:16px 4px 18px;overflow-x:auto;font:500 clamp(.74rem,1.5vw,.92rem)/1.75 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--text);tab-size:4}
+.abn pre code{display:block;font:inherit}
+.abn .cl{display:block}
+.abn .ln{display:inline-block;width:2.6em;padding-right:1.1em;text-align:right;color:var(--dim);user-select:none}
 </style>
 </head>
 <body>
