@@ -586,7 +586,7 @@ section.seen::before{transform:scaleX(1)}
 <!-- ABOUT -->
 <section id="about" class="pg alt" data-pages="home">
   <div class="wrap">
-    <div class="head reveal"><span class="eyebrow"><i class="fa-solid fa-user"></i>About me</span><h2>Turning images and data into working AI</h2></div>
+    <div class="head reveal"><span class="eyebrow"><i class="fa-solid fa-user"></i>About me</span><h2 id="about-heading">Turning images and data into working AI</h2></div>
     <figure class="abn reveal">
       <div class="abn-main">
         <div class="abn-code" role="img" aria-label="A short profile written as Python code: name Md Feroz Ahmed, role AI Engineer and Researcher, focus on Computer Vision and Deep Learning, stack Python, PyTorch and OpenCV, open to AI/ML and research roles.">
@@ -601,27 +601,11 @@ section.seen::before{transform:scaleX(1)}
       <div class="abn-photo"><img src="img/portrait-hd.jpg" alt="Portrait of Md Feroz Ahmed" loading="lazy" width="1120" height="1400"></div>
     </figure>
     <div class="about-grid">
-      <div class="about-text reveal">
-        <p>I'm a <b>Computer Science and Engineering undergraduate at Pundra University of Science & Technology</b> (5th semester, CGPA 3.90 out of 4.00), looking for roles as an <b>AI/ML engineer</b>, <b>computer vision engineer</b> or <b>research assistant</b>.</p>
-        <p>I train and ship deep learning models: YOLO detectors and trackers for traffic video, face recognition for university attendance, and CNNs for medical images. On Kaggle I'm a <b>Notebooks Expert ranked <span data-kg="rank">469</span> of <span data-kg="total">57,237</span></b>, with <span data-kg="notebooks">56</span> public notebooks, <span data-kg="datasets">24</span> datasets and <span data-kg="competitions">13</span> competitions.</p>
-        <p>I completed the <b>Machine Learning Specialization from DeepLearning.AI and Stanford University</b>, along with IBM and OpenCV courses, and I lead teams: General Secretary of the university Computer & Programming Club, Treasurer of the IEEE PUB Student Branch, Joint General Secretary of PUB Blood AID, team leader at NASA Space Apps Challenge 2026, and <b>runner-up with my team at the PUB CSE Fest 2024 Hackathon</b>. I also organise science olympiads in Bogura and was named <b>Best Volunteer at BDOAA in 2025 and at the 2026 national round</b>; I am now the Bogura Regional Organizer.</p>
-      </div>
-      <div class="facts reveal">
-        <div class="card fact tilt"><span class="ic"><i class="fa-solid fa-graduation-cap"></i></span><div><small>Degree</small><b>B.Sc. in CSE, 2024–2028</b></div></div>
-        <div class="card fact tilt"><span class="ic"><i class="fa-solid fa-chart-line"></i></span><div><small>CGPA</small><b>3.90 out of 4.00</b></div></div>
-        <div class="card fact tilt"><span class="ic"><i class="fa-brands fa-kaggle"></i></span><div><small>Kaggle</small><b>Notebooks Expert</b></div></div>
-        <div class="card fact tilt"><span class="ic"><i class="fa-solid fa-users"></i></span><div><small>Leadership</small><b>General Secretary, PUB CPC</b></div></div>
-        <div class="card fact tilt"><span class="ic"><i class="fa-solid fa-language"></i></span><div><small>Languages</small><b>Bangla, English</b></div></div>
-        <div class="card fact tilt"><span class="ic"><i class="fa-solid fa-globe"></i></span><div><small>Open to</small><b>AI/ML · CV · Research Assistant</b></div></div>
-      </div>
+      <div class="about-text reveal" id="about-text"></div>
+      <div class="facts reveal" id="about-facts"></div>
     </div>
 
-    <div class="focus-grid" style="margin-top:56px">
-      <div class="card focus tilt reveal"><span class="ic"><i class="fa-solid fa-eye"></i></span><h3>Computer Vision</h3><p>Detection, tracking, pose, OCR and face recognition with OpenCV and Ultralytics YOLO.</p></div>
-      <div class="card focus tilt reveal"><span class="ic"><i class="fa-solid fa-brain"></i></span><h3>Deep Learning</h3><p>CNNs, transfer learning and Transformers in PyTorch and TensorFlow.</p></div>
-      <div class="card focus tilt reveal"><span class="ic"><i class="fa-solid fa-robot"></i></span><h3>AI Agents and LLMs</h3><p>Tool-using assistants with Gemini function calling, LangChain and Hugging Face.</p></div>
-      <div class="card focus tilt reveal"><span class="ic"><i class="fa-solid fa-chart-pie"></i></span><h3>Machine Learning</h3><p>EDA, feature engineering and boosted ensembles for tabular prediction.</p></div>
-    </div>
+    <div class="focus-grid" id="focus-grid" style="margin-top:56px"></div>
   </div>
 </section>
 
@@ -653,12 +637,8 @@ section.seen::before{transform:scaleX(1)}
   <div class="wrap">
     <div class="research reveal">
       <span class="eyebrow"><i class="fa-solid fa-flask"></i>Research interests</span>
-      <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin:10px 0 24px">Where I want to go deeper</h2>
-      <div class="r-tags">
-        <span><i class="fa-solid fa-eye"></i>Computer Vision</span>
-        <span><i class="fa-solid fa-brain"></i>Deep Learning</span>
-        <span><i class="fa-solid fa-wand-magic-sparkles"></i>Generative AI</span>
-      </div>
+      <h2 id="research-heading" style="font-size:clamp(1.6rem,3vw,2.2rem);margin:10px 0 24px">Where I want to go deeper</h2>
+      <div class="r-tags" id="research-tags"></div>
     </div>
   </div>
 </section>

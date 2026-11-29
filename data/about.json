@@ -1,0 +1,77 @@
+{
+  "heading": "Turning images and data into working AI",
+  "paragraphs": [
+    "I'm a **Computer Science and Engineering undergraduate at Pundra University of Science & Technology** (5th semester, CGPA 3.90 out of 4.00), looking for roles as an **AI/ML engineer**, **computer vision engineer** or **research assistant**.",
+    "I train and ship deep learning models: YOLO detectors and trackers for traffic video, face recognition for university attendance, and CNNs for medical images. On Kaggle I'm a **Notebooks Expert ranked {kaggle.rank} of {kaggle.total}**, with {kaggle.notebooks} public notebooks, {kaggle.datasets} datasets and {kaggle.competitions} competitions.",
+    "I completed the **Machine Learning Specialization from DeepLearning.AI and Stanford University**, along with IBM and OpenCV courses, and I lead teams: General Secretary of the university Computer & Programming Club, Treasurer of the IEEE PUB Student Branch, Joint General Secretary of PUB Blood AID, team leader at NASA Space Apps Challenge 2026, and **runner-up with my team at the PUB CSE Fest 2024 Hackathon**. I also organise science olympiads in Bogura and was named **Best Volunteer at BDOAA in 2025 and at the 2026 national round**; I am now the Bogura Regional Organizer."
+  ],
+  "facts": [
+    {
+      "icon": "fa-solid fa-graduation-cap",
+      "label": "Degree",
+      "value": "B.Sc. in CSE, 2024–2028"
+    },
+    {
+      "icon": "fa-solid fa-chart-line",
+      "label": "CGPA",
+      "value": "3.90 out of 4.00"
+    },
+    {
+      "icon": "fa-brands fa-kaggle",
+      "label": "Kaggle",
+      "value": "Notebooks Expert"
+    },
+    {
+      "icon": "fa-solid fa-users",
+      "label": "Leadership",
+      "value": "General Secretary, PUB CPC"
+    },
+    {
+      "icon": "fa-solid fa-language",
+      "label": "Languages",
+      "value": "Bangla, English"
+    },
+    {
+      "icon": "fa-solid fa-globe",
+      "label": "Open to",
+      "value": "AI/ML · CV · Research Assistant"
+    }
+  ],
+  "focus": [
+    {
+      "icon": "fa-solid fa-eye",
+      "title": "Computer Vision",
+      "text": "Detection, tracking, pose, OCR and face recognition with OpenCV and Ultralytics YOLO."
+    },
+    {
+      "icon": "fa-solid fa-brain",
+      "title": "Deep Learning",
+      "text": "CNNs, transfer learning and Transformers in PyTorch and TensorFlow."
+    },
+    {
+      "icon": "fa-solid fa-robot",
+      "title": "AI Agents and LLMs",
+      "text": "Tool-using assistants with Gemini function calling, LangChain and Hugging Face."
+    },
+    {
+      "icon": "fa-solid fa-chart-pie",
+      "title": "Machine Learning",
+      "text": "EDA, feature engineering and boosted ensembles for tabular prediction."
+    }
+  ],
+  "research_heading": "Where I want to go deeper",
+  "research_tags": [
+    {
+      "icon": "fa-solid fa-eye",
+      "label": "Computer Vision"
+    },
+    {
+      "icon": "fa-solid fa-brain",
+      "label": "Deep Learning"
+    },
+    {
+      "icon": "fa-solid fa-wand-magic-sparkles",
+      "label": "Generative AI"
+    }
+  ]
+}

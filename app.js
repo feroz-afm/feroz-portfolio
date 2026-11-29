@@ -23,6 +23,16 @@ function renderTimeline(el,items){
 renderTimeline(document.getElementById('tl-education'),EDUCATION);
 renderTimeline(document.getElementById('tl-leadership'),LEADERSHIP);
 renderTimeline(document.getElementById('tl-achievements'),ACHIEVEMENTS);
+function renderAbout(a){
+  const {esc,rich}=SITE,q=s=>document.querySelector(s);
+  q('#about-heading').textContent=a.heading;
+  q('#about-text').innerHTML=a.paragraphs.map(p=>`<p>${rich(p)}</p>`).join('\n');
+  q('#about-facts').innerHTML=a.facts.map(f=>`<div class="card fact tilt"><span class="ic"><i class="${esc(f.icon)}"></i></span><div><small>${esc(f.label)}</small><b>${esc(f.value)}</b></div></div>`).join('\n');
+  q('#focus-grid').innerHTML=a.focus.map(f=>`<div class="card focus tilt reveal"><span class="ic"><i class="${esc(f.icon)}"></i></span><h3>${esc(f.title)}</h3><p>${rich(f.text)}</p></div>`).join('\n');
+  q('#research-heading').textContent=a.research_heading;
+  q('#research-tags').innerHTML=a.research_tags.map(t=>`<span><i class="${esc(t.icon)}"></i>${esc(t.label)}</span>`).join('\n');
+}
+renderAbout(ABOUT);
 /*@render*/
 /* ---------- Kaggle numbers from data/kaggle.json ---------- */
 document.querySelectorAll('[data-kg]').forEach(e=>{const v=KAGGLE[e.dataset.kg];if(v!==undefined)e.textContent=(e.dataset.prefix||'')+v});
