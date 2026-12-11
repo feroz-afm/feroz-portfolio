@@ -188,7 +188,11 @@
     "date": "Dec 2026 · Team Leader",
     "title": "Team Leader, Byte City AI Hackathon, RUET CSE Fest 2K27",
     "text": "Led **Team Epoch Zero** in Mission 01 (online preliminary) and built **Night Watch**, a real-time fraud rule engine for Byte City Bank that compiles the risk desk's English rules into exact rules with an LLM.",
-    "points": [],
+    "points": [
+      "**Team:** Md. Naim Babu (backend developer), Md Toufic Hasan (video and presentation), Md. Rakibul Hasan (feature engineer, East West University), and me (team leader and lead developer).",
+      "**What I built:** the server architecture, the LLM rule compiler, deployment on Render and the tests.",
+      "**How it works:** Gemini turns each English rule into a checked JSON rule within the time limit, with model fallback, and the engine answers every event exactly once, in order, using 51 facts and features."
+    ],
     "photos": [
       {
         "image": "img/nightwatch-team.jpg",
