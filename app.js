@@ -110,9 +110,10 @@ const pg=document.getElementById('proj-grid');
 pg.innerHTML=PROJECTS.map(p=>`<article class="card proj tilt" data-c="${p.c}">
   <div class="proj-top ${p.g}${p.img?' has-img':''}"${p.img?` style="background-image:url('${p.img}')"`:''}>${p.lead?'<span class="lead-badge">Team leader</span>':''}${p.img?'':`<i class="${p.i}"></i>`}</div>
   <div class="proj-body"><span class="proj-tag">${p.tag}</span><h3>${p.t}</h3><p>${p.d}</p>
+  ${(p.pts||[]).length?`<ul class="cert-list">${p.pts.map(x=>`<li>${SITE.rich(x)}</li>`).join('')}</ul>`:''}
   ${p.m?`<div class="metric">${p.m}</div>`:''}
   <div class="tags">${p.s.map(x=>`<span>${x}</span>`).join('')}</div>
-  <div class="proj-links">${p.l.map(([a,h])=>`<a class="btn sm ${a==='GitHub'?'ghost':a==='Live app'?'':'violet'}" href="${h}" target="_blank" rel="noopener"><i class="${({'GitHub':'fa-brands fa-github','Kaggle':'fa-brands fa-kaggle','Live app':'fa-solid fa-globe','Demo video':'fa-solid fa-circle-play'})[a]||'fa-solid fa-link'}"></i>${a}</a>`).join('')}${p.l.length?'':`<span class="tags" style="margin:0"><span>${p.note||'Private repository'}</span></span>`}</div>
+  <div class="proj-links">${p.l.map(([a,h])=>`<a class="btn sm ${a==='GitHub'?'ghost':a==='Live app'||a==='Live service'?'':'violet'}" href="${h}" target="_blank" rel="noopener"><i class="${({'GitHub':'fa-brands fa-github','Kaggle':'fa-brands fa-kaggle','Live app':'fa-solid fa-globe','Live service':'fa-solid fa-globe','Demo video':'fa-solid fa-circle-play'})[a]||'fa-solid fa-link'}"></i>${a}</a>`).join('')}${p.l.length?'':`<span class="tags" style="margin:0"><span>${p.note||'Private repository'}</span></span>`}</div>
   </div></article>`).join('');
 
 /* ---------- filters ---------- */

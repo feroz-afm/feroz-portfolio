@@ -127,11 +127,15 @@ content:
         label: "Icon"
         description: "Font Awesome class"
       - name: image
-        label: "Cover picture (optional)"
+        label: "Cover picture (optional, best 1200 x 650)"
         type: image
       - name: description
         label: "Description"
         type: text
+      - name: highlights
+        label: "Highlights (optional)"
+        description: "Short bullet points shown under the description. **bold** works."
+        list: true
       - name: metric
         label: "Result line (optional)"
       - name: stack
