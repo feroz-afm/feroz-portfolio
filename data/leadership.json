@@ -30,6 +30,8 @@
     "date_icon": "fa-solid fa-hand-holding-heart",
     "date": "2026 · Volunteer · Regional round",
     "title": "Volunteer, BDOAA 2026 Bogura Regional Round",
+    "group": "volunteer",
+    "sort": "2026-1",
     "text": "Volunteered at the Bogura Regional Round of the Bangladesh Olympiad on Astronomy and Astrophysics 2026, held at RDA Laboratory School and College, Bogura.",
     "points": [
       "**Certificate of Appreciation** from BDOAA, CASSA and Youth Buildup Community, in recognition of volunteering work at the Bogura Regional Round."
@@ -141,6 +143,8 @@
     "date_icon": "",
     "date": "2024 – 2026",
     "title": "Olympiad organiser",
+    "group": "volunteer",
+    "sort": "2026-9",
     "text": "Bangladesh Physics Olympiad, Bogura regional round: promoted from Volunteer (15th BdPhO 2025) to Assistant Regional Organizer (16th BdPhO 2026) and then Regional Organizer. Bangladesh Olympiad on Astronomy and Astrophysics (BDOAA): Assistant Regional Organizer and Best Volunteer (2025), Best Volunteer at the 2026 national round, now Bogura Regional Organizer.",
     "points": [],
     "photos": [],
@@ -151,6 +155,8 @@
     "date_icon": "fa-solid fa-arrow-trend-up",
     "date": "Promoted · Assistant Regional Organizer",
     "title": "Assistant Regional Organizer, 16th Bangladesh Physics Olympiad 2026",
+    "group": "volunteer",
+    "sort": "2026-0",
     "text": "Promoted from volunteer to Assistant Regional Organizer for the Bogura regional round and worked as a program organizer for the event.",
     "points": [
       "**What I did:** coordinated the volunteer team, managed exam halls and seating, handled question and answer papers, and prepared medals and certificates for the prize-giving.",
@@ -204,6 +210,8 @@
     "date_icon": "fa-solid fa-hand-holding-heart",
     "date": "2024 · Volunteer",
     "title": "Volunteer, 15th Bangladesh Physics Olympiad 2025",
+    "group": "volunteer",
+    "sort": "2025-0",
     "text": "Bogura Regional Round, held at the Pundra University of Science & Technology campus. Received two certificates:",
     "points": [
       "**Certificate of Recognition** from Pundra University, for outstanding contributions and dedicated service as a volunteer, promoting excellence in science among participants.",
