@@ -38,6 +38,13 @@ Notun entry list-er niche jora hoy. Order bodlate entry-ta drag kore ghorao.
 - `**ei rokom**` likhle bold hoy.
 - About paragraph-e `{kaggle.rank}`, `{kaggle.total}`, `{kaggle.notebooks}`, `{kaggle.datasets}`, `{kaggle.competitions}` likhle **Kaggle numbers** section-er number boshe jay. Kaggle-er number bodlale shudhu oi ek jaygay bodlaw.
 
+## Menu ar notun page
+
+Upore menu-te 3 ta dropdown ache: **AI** (ML, Deep Learning, Computer Vision, LLMs & Agents), **Projects** (Projects, Hackathons & Fests, Leadership) ar **Learning** (Kaggle, Certificates, Education). Achievements ar Contact alada.
+
+- Kono entry **Hackathons & Fests** page-e dekhate chaile Leadership ba Achievements-er oi entry-te **Show on the Hackathons page** theke `hackathon` dao, ar **Order** e shal-mash dao (jemon `2026-12`, notun age).
+- Menu-r lekha bodlate ba notun item dite `index.html`-er `<nav>` block-e `<li class="dd">` er bhitore dekho. Dropdown-er code `src/nav.ts` (TypeScript), compile hoye `nav.js` hoy.
+
 ## Site-er rong (Cream, Mint, Blush, Old)
 
 Site-er niche dan kone ekta chhoto pill ache: **Cream**, **Mint**, **Blush**, **Old**. Je kono ekta-te click korlei rong bodle jay, ar browser-e mone thake.
