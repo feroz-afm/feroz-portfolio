@@ -38,6 +38,14 @@ Notun entry list-er niche jora hoy. Order bodlate entry-ta drag kore ghorao.
 - `**ei rokom**` likhle bold hoy.
 - About paragraph-e `{kaggle.rank}`, `{kaggle.total}`, `{kaggle.notebooks}`, `{kaggle.datasets}`, `{kaggle.competitions}` likhle **Kaggle numbers** section-er number boshe jay. Kaggle-er number bodlale shudhu oi ek jaygay bodlaw.
 
+## Site-er rong (Cream, Mint, Blush, Old)
+
+Site-er niche dan kone ekta chhoto pill ache: **Cream**, **Mint**, **Blush**, **Old**. Je kono ekta-te click korlei rong bodle jay, ar browser-e mone thake.
+
+- Pratham bar jara site-e ashe tara **Cream** dekhe. Eta bodlate `index.html`-er `:root{...}` block-er rong bodlao.
+- Mint, Blush ar Old-er rong `:root[data-t="lb"]`, `:root[data-t="lc"]`, `:root[data-t="old"]` block-e ache.
+- Pill-er code `src/theme.ts` (TypeScript), compile hoye `theme.js` hoy.
+
 ## Skills ar Projects
 
 - Skill-er **Groups**: `core` dile Core Skills-e ashe; `lang`, `dl`, `cv`, `ml`, `agent`, `data`, `ops`, `robo`, `lead`, `remote` filter-er jonno.
