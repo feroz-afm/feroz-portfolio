@@ -1,5 +1,27 @@
 [
   {
+    "title": "Night Watch",
+    "tag": "AI Engineering · Byte City AI Hackathon 2K27",
+    "groups": [
+      "ai",
+      "featured"
+    ],
+    "color": "g5",
+    "icon": "fa-solid fa-moon",
+    "description": "Real-time fraud rule engine for Byte City Bank. An LLM (Gemini) turns the risk desk's spoken-English rules into exact JSON rules, and the service returns one decision for every banking event inside the 8-second limit. Events run exactly once and in order, with a ledger of balances, holds and freezes for every simulated night.",
+    "metric": "",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "asyncio",
+      "Gemini API",
+      "Render"
+    ],
+    "links": [],
+    "team_leader": true,
+    "note": ""
+  },
+  {
     "title": "PUB AttendEye",
     "tag": "Computer Vision",
     "groups": [
