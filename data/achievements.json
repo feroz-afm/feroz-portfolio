@@ -41,7 +41,9 @@
         "image": "img/hack24-certificate.jpg",
         "alt": "Certificate of Achievement, Runner-Up, PUB CSE Fest 2024 Hackathon"
       }
-    ]
+    ],
+    "group": "hackathon",
+    "sort": "2024-11"
   },
   {
     "award": true,
@@ -180,7 +182,9 @@
         "style": "ghost",
         "url": "https://lnkd.in/p/gX7cAiDs"
       }
-    ]
+    ],
+    "group": "hackathon",
+    "sort": "2026-11"
   },
   {
     "award": false,
@@ -220,7 +224,9 @@
         "image": "img/nightwatch-team.jpg",
         "alt": "Team Epoch Zero, Night Watch, Byte City AI Hackathon, RUET CSE Fest 2K27"
       }
-    ]
+    ],
+    "group": "hackathon",
+    "sort": "2026-12"
   },
   {
     "award": false,
@@ -275,7 +281,9 @@
         "image": "img/duet26-certificate.jpg",
         "alt": "Participant certificate, AI Hackathon, DUET CSE Carnival 2026"
       }
-    ]
+    ],
+    "group": "hackathon",
+    "sort": "2026-06"
   },
   {
     "award": false,
