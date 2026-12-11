@@ -101,7 +101,9 @@
         "image": "img/pubcsefest26-penta-labours.jpg",
         "alt": "Team The Penta Labours, Hackathon, PUB CSE Fest 2026"
       }
-    ]
+    ],
+    "group": "hackathon",
+    "sort": "2026-03"
   },
   {
     "award": false,
