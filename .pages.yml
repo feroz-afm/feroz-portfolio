@@ -312,6 +312,15 @@ content:
       - name: award
         label: "Gold style (for awards)"
         type: boolean
+      - name: group
+        label: "Show on the Hackathons page"
+        type: select
+        options:
+          values: ["hackathon"]
+        description: "Pick hackathon to list this entry on the Hackathons and fests page. Leave empty for the normal page."
+      - name: sort
+        label: "Order on the Hackathons page"
+        description: "Year and month, for example 2026-12. Newest first."
       - name: points
         label: "Bullet points"
         type: text
@@ -374,6 +383,15 @@ content:
       - name: award
         label: "Gold style (for awards)"
         type: boolean
+      - name: group
+        label: "Show on the Hackathons page"
+        type: select
+        options:
+          values: ["hackathon"]
+        description: "Pick hackathon to list this entry on the Hackathons and fests page. Leave empty for the normal page."
+      - name: sort
+        label: "Order on the Hackathons page"
+        description: "Year and month, for example 2026-12. Newest first."
       - name: points
         label: "Bullet points"
         type: text
