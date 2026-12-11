@@ -525,6 +525,9 @@ section.seen::before{transform:scaleX(1)}
 .dd-btn:hover,.dd.open .dd-btn{color:var(--text);background:rgba(var(--ar),.07)}
 .dd.open .dd-btn i{transform:rotate(180deg)}
 .dd.has-active .dd-btn{color:var(--accent-text);background:rgba(var(--ar),.12)}
+.links{align-items:center}
+.links>li{display:flex;align-items:center}
+.links>li>a,.dd-btn{display:flex;align-items:center;line-height:1.6;height:38px;font-family:Inter,system-ui,sans-serif}
 .dd-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .dd-menu{display:none;position:absolute;top:100%;left:0;min-width:280px;margin-top:8px;padding:10px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px var(--sh2)}
 .dd-menu::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
@@ -537,11 +540,12 @@ html .links .dd-menu a:hover{background:rgba(var(--ar),.09)}
 html .links .dd-menu a.active{background:rgba(var(--ar),.14);color:var(--accent-text)}
 @media (min-width:1281px) and (hover:hover){.dd:hover .dd-menu{display:block}.dd:hover .dd-btn{color:var(--text);background:rgba(var(--ar),.07)}.dd:hover .dd-btn i{transform:rotate(180deg)}}
 @media (max-width:1280px){
-  .links{max-height:calc(100vh - 72px);overflow-y:auto}
-  .dd-btn{width:100%;justify-content:space-between;padding:12px 10px;font-size:.95rem}
+  .links{max-height:calc(100vh - 72px);overflow-y:auto;align-items:stretch}
+  .dd-btn{width:100%;justify-content:space-between;padding:12px 10px;font-size:.95rem;height:auto}
   .dd-menu{position:static;min-width:0;margin:0 0 6px 10px;padding:4px 0 4px 10px;border:0;border-left:2px solid var(--line);border-radius:0;box-shadow:none;background:none}
   .dd-menu::before{display:none}
-  .links>li>a{display:block;padding:12px 10px;font-size:.95rem}
+  .links>li>a{display:block;padding:12px 10px;font-size:.95rem;height:auto}
+  .links>li{display:block}
 }
 @media (prefers-reduced-motion:reduce){.dd.open .dd-menu{animation:none}}
 
