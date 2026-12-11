@@ -4,6 +4,7 @@
     "tag": "AI Engineering · Byte City AI Hackathon 2K27",
     "groups": [
       "ai",
+      "agent",
       "featured"
     ],
     "color": "g5",
@@ -123,6 +124,7 @@
     "tag": "AI Engineering · AI Agent",
     "groups": [
       "ai",
+      "agent",
       "featured"
     ],
     "color": "g3",
@@ -144,6 +146,7 @@
     "tag": "AI Engineering · NASA Space Apps 2026",
     "groups": [
       "ai",
+      "agent",
       "featured"
     ],
     "color": "g4",
