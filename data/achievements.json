@@ -184,6 +184,16 @@
   },
   {
     "award": false,
+    "date_icon": "fa-solid fa-moon",
+    "date": "Dec 2026 · Team Leader",
+    "title": "Team Leader, Byte City AI Hackathon, RUET CSE Fest 2K27",
+    "text": "Led **Team Epoch Zero** in Mission 01 (online preliminary) and built **Night Watch**, a real-time fraud rule engine for Byte City Bank that compiles the risk desk's English rules into exact rules with an LLM.",
+    "points": [],
+    "photos": [],
+    "buttons": []
+  },
+  {
+    "award": false,
     "date_icon": "",
     "date": "2026",
     "title": "ICPC Asia Dhaka Regional Preliminary 2026",
