@@ -106,8 +106,9 @@ const sg=document.getElementById('skill-grid');
 const DOTS=16;
 sg.innerHTML=SKILLS.map(([n,ic,c,note,pct])=>{const v=pct||(c.split(' ').includes('core')?90:75),on=Math.round(v/100*DOTS);
   return `<div class="card skill tilt" data-c="${c}"><i class="${ic}"></i><b>${n}</b>${note?`<small>${note}</small>`:''}<div class="meter" aria-hidden="true"><div class="dots">${Array.from({length:DOTS},(_,k)=>`<span class="${k<on?'on':''}" style="--k:${k}"></span>`).join('')}</div><em>${v}%</em></div></div>`}).join('');
-const mqItems=SKILLS.filter(x=>x[2].split(' ').includes('core')).map(([n,ic])=>`<span class="mq-item"><i class="${ic}"></i>${n}</span>`).join('');
-document.getElementById('mq').innerHTML=mqItems+mqItems;
+const mqList=SKILLS.filter(x=>x[2].split(' ').includes('core')).map(([n,ic])=>`<span class="mq-item"><i class="${ic}"></i>${n}</span>`);
+const mqCut=Math.ceil(mqList.length*0.55);
+document.getElementById('mq').innerHTML=`<div class="mq-row">${mqList.slice(0,mqCut).join('')}</div><div class="mq-row">${mqList.slice(mqCut).join('')}</div>`;
 const pg=document.getElementById('proj-grid');
 pg.innerHTML=PROJECTS.map(p=>`<article class="card proj tilt" data-c="${p.c}">
   <div class="proj-top ${p.g}${p.img?' has-img':''}"${p.img?` style="background-image:url('${p.img}')"`:''}>${p.lead?'<span class="lead-badge">Team leader</span>':''}${p.img?'':`<i class="${p.i}"></i>`}</div>
