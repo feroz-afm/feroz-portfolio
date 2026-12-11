@@ -17,7 +17,16 @@
       "Gemini API",
       "Render"
     ],
-    "links": [],
+    "links": [
+      {
+        "label": "Live service",
+        "url": "https://nightwatch-fraud-engine.onrender.com"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/feroz-afm/nightwatch-fraud-engine"
+      }
+    ],
     "team_leader": true,
     "note": ""
   },
