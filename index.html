@@ -486,9 +486,9 @@ section.seen::before{transform:scaleX(1)}
 }
 
 /* ---------- About card: code window, portrait and contact chips, built in HTML so it stays sharp ---------- */
-.abn{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:clamp(18px,3vw,34px);align-items:center;margin:0 0 34px;padding:clamp(16px,2.6vw,28px);border-radius:22px;background:linear-gradient(135deg,#fff,var(--card2));border:1px solid var(--line);box-shadow:0 18px 50px var(--sh)}
+.abn{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:clamp(18px,3vw,34px);align-items:center;margin:0 0 34px;padding:clamp(16px,2.6vw,28px);border-radius:22px;background:linear-gradient(135deg,var(--surface),var(--card2));border:1px solid var(--line);box-shadow:0 18px 50px var(--sh)}
 .abn-main{display:flex;flex-direction:column;gap:16px;min-width:0}
-.abn-code{border-radius:14px;background:#fff;border:1px solid var(--line);overflow:hidden;box-shadow:0 8px 24px rgba(20,20,30,.06)}
+.abn-code{border-radius:14px;background:var(--surface);border:1px solid var(--line);overflow:hidden;box-shadow:0 8px 24px rgba(20,20,30,.06)}
 .abn-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--card2);font:600 .78rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--dim)}
 .abn-bar i{width:11px;height:11px;border-radius:50%;background:#ef6b6b}
 .abn-bar i:nth-child(2){background:#f2b84b}.abn-bar i:nth-child(3){background:#4cc38a}
@@ -516,7 +516,7 @@ section.seen::before{transform:scaleX(1)}
 @media (max-width:430px){.abn pre{font-size:.7rem}}
 @media (prefers-reduced-motion:reduce){.abn .caret{animation:none}.abn-photo{transform:none!important;transition:none}.abn-chip{transition:none}}
 .abn-contact{display:flex;flex-wrap:wrap;gap:10px}
-.abn-chip{position:relative;display:inline-flex;align-items:center;max-width:100%;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 4px 0 var(--sh);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.abn-chip{position:relative;display:inline-flex;align-items:center;max-width:100%;border-radius:14px;background:var(--surface);border:1px solid var(--line);box-shadow:0 4px 0 var(--sh);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
 .abn-chip:hover,.abn-chip:focus-within{transform:translateY(-2px);border-color:rgba(var(--ar),.55);box-shadow:0 6px 0 var(--sh)}
 .abn-chip a{display:inline-flex;align-items:center;gap:10px;min-width:0;padding:9px 6px 9px 10px;color:var(--text);font-weight:600;font-size:.92rem;text-decoration:none}
 .abn-val{overflow-wrap:anywhere}
