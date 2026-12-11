@@ -236,6 +236,13 @@
     ]
   },
   {
+    "name": "Prompt Engineering",
+    "icon": "fa-solid fa-terminal",
+    "groups": [
+      "agent"
+    ]
+  },
+  {
     "name": "LangChain",
     "icon": "fa-solid fa-link",
     "groups": [
