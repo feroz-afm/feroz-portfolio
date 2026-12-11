@@ -29,7 +29,13 @@
     ],
     "team_leader": true,
     "note": "",
-    "image": "img/nightwatch-team.jpg"
+    "image": "img/nightwatch-team.jpg",
+    "highlights": [
+      "**LLM rule compiler:** Gemini turns each English rule into a checked JSON rule (when, then, stop), cached by hash, with a second model as backup when one is slow or busy.",
+      "**Exactly once, in order:** a repeated event gets its stored answer, a changed payload is refused, and early events wait in a queue for each night.",
+      "**A real ledger:** balances, holds, freezes, hourly hold limits and analyst verdicts are tracked separately for every simulated night.",
+      "**Tested:** 51 facts and features, 19 scenario tests and a Night 0 replay, run locally and on the live service."
+    ]
   },
   {
     "title": "PUB AttendEye",
