@@ -20,11 +20,13 @@ function renderTimeline(el,items){
     return `<div class="tl-item reveal${it.award?' award':''}"><div class="card"><span class="when">${it.date_icon?`<i class="${esc(it.date_icon)}"></i> `:''}${esc(it.date)}</span><h4>${esc(it.title)}</h4>${it.text?`<p>${rich(it.text)}</p>`:''}${(it.points||[]).length?`<ul class="cert-list">${it.points.map(x=>`<li>${rich(x)}</li>`).join('')}</ul>`:''}${photos?`<div class="gallery">${photos}</div>`:''}${btns?`<div class="cert-btns">${btns}</div>`:''}</div></div>`;
   }).join('\n');
 }
+const inGroup=g=>x=>x.group===g,notGrouped=x=>!x.group;
+const bySort=(a,b)=>String(b.sort||'').localeCompare(String(a.sort||''));
 renderTimeline(document.getElementById('tl-education'),EDUCATION);
-renderTimeline(document.getElementById('tl-leadership'),LEADERSHIP);
-const isHack=x=>x.group==='hackathon';
-renderTimeline(document.getElementById('tl-achievements'),ACHIEVEMENTS.filter(x=>!isHack(x)));
-renderTimeline(document.getElementById('tl-hackathons'),[...ACHIEVEMENTS,...LEADERSHIP].filter(isHack).sort((a,b)=>String(b.sort||'').localeCompare(String(a.sort||''))));
+renderTimeline(document.getElementById('tl-leadership'),LEADERSHIP.filter(notGrouped));
+renderTimeline(document.getElementById('tl-achievements'),ACHIEVEMENTS.filter(notGrouped));
+renderTimeline(document.getElementById('tl-hackathons'),[...ACHIEVEMENTS,...LEADERSHIP].filter(inGroup('hackathon')).sort(bySort));
+renderTimeline(document.getElementById('tl-volunteering'),[...ACHIEVEMENTS,...LEADERSHIP].filter(inGroup('volunteer')).sort(bySort));
 function renderAbout(a){
   const {esc,rich}=SITE,q=s=>document.querySelector(s);
   q('#about-heading').textContent=a.heading;
@@ -170,9 +172,9 @@ const onScrollFx=()=>{navEl.classList.toggle('scrolled',scrollY>40);};
 addEventListener('scroll',onScrollFx,{passive:true});onScrollFx();
 
 /* ---------- pages: Home + one page per button ---------- */
-const PAGES=['home','ml','dl','cv','llm','projects','hackathons','kaggle','certificates','achievements','leadership','education','contact'];
+const PAGES=['home','ml','dl','cv','llm','projects','hackathons','kaggle','certificates','achievements','leadership','volunteering','education','contact'];
 const ALIAS={about:'home',skills:'home',research:'home',demos:'projects',certifications:'certificates'};
-const TITLES={home:'Md Feroz Ahmed · AI/ML and Computer Vision',ml:'Machine Learning',dl:'Deep Learning',cv:'Computer Vision',llm:'LLMs and Agents',projects:'Projects',hackathons:'Hackathons and Fests',kaggle:'Kaggle',certificates:'Certificates',achievements:'Achievements',leadership:'Leadership',education:'Education',contact:'Contact'};
+const TITLES={home:'Md Feroz Ahmed · AI/ML and Computer Vision',ml:'Machine Learning',dl:'Deep Learning',cv:'Computer Vision',llm:'LLMs and Agents',projects:'Projects',hackathons:'Hackathons and Fests',kaggle:'Kaggle',certificates:'Certificates',achievements:'Achievements',leadership:'Leadership',volunteering:'Volunteering',education:'Education',contact:'Contact'};
 const TOPICS={
   ml:{icon:'fa-solid fa-chart-pie',eb:'Machine Learning',h:'Machine learning, end to end',p:'Regression, classification, feature engineering, evaluation and Kaggle practice, backed by the Stanford and DeepLearning.AI specialization.',f:'ml',act:[['#kaggle','fa-brands fa-kaggle','Kaggle notebooks'],['#certificates','fa-solid fa-certificate','All certificates']]},
   dl:{icon:'fa-solid fa-brain',eb:'Deep Learning',h:'Neural networks that ship',p:'CNNs, transfer learning, Transformers and detectors trained in PyTorch and TensorFlow.',f:'dl',act:[['#projects','fa-solid fa-laptop-code','All projects'],['#kaggle','fa-brands fa-kaggle','Kaggle notebooks']]},
