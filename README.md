@@ -57,6 +57,6 @@ Live site: https://feroz-portfolio-h82y.vercel.app/
 
 ## Colours and background
 
-The look is a light mint palette. Every colour the page uses is read from the `:root` block at the top of the `<style>` in `index.html`, so a new palette only means changing that block (`--accent`, `--accent2`, `--bg`, the `--ar` / `--ar2` colour triplets, and so on).
+The page has four colour themes: **Cream** (the default), **Mint**, **Blush** and **Old** (dark). A small pill at the bottom of the page switches between them with one click and the browser remembers the choice (`src/theme.ts`, compiled to `theme.js`; an inline script in `<head>` applies the saved colour before the page paints). Every colour the page uses is read from CSS variables: the default Cream palette is the `:root` block at the top of the `<style>` in `index.html`, and `:root[data-t="lb"]`, `:root[data-t="lc"]` and `:root[data-t="old"]` override it for Mint, Blush and Old. A new palette only means changing those blocks (`--accent`, `--accent2`, `--bg`, the `--ar` / `--ar2` colour triplets, the `--gl1`-`--gl3` background glows, and so on).
 
 The moving background sits in the `.bgfx` layer: three slow glows (`.gl1`, `.gl2`, `.gl3`, their colours are set in the CSS right below `/* animated page background */`), thin vertical lines, a soft light that follows the pointer, and film grain (`.grain`). Remove the `.bgfx` and `.grain` elements to get a plain page. Phones get a lighter version, and people who ask their system for reduced motion get no movement.
