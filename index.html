@@ -407,28 +407,28 @@ footer{padding:34px 0;border-top:1px solid var(--line);color:var(--dim);font-siz
 .btn.nav-cta.active{background:var(--accent);color:#06101f}
 @media (prefers-reduced-motion:reduce){.pg.enter{animation:none}}
 
-/* ---------- light mint palette: things that were written for a dark page ---------- */
-.hero{background:none}
-.alt{background:rgba(255,255,255,.55)}
-.g1{background:linear-gradient(135deg,var(--accent-dark),var(--accent))}
-.g2{background:linear-gradient(135deg,var(--accent2-dark),var(--accent2))}
-.g3{background:linear-gradient(135deg,#f59e0b,var(--accent))}
-.g4{background:linear-gradient(135deg,var(--accent2-dark),var(--accent))}
-.g5{background:linear-gradient(135deg,var(--accent-dark),var(--accent2))}
-.demo-media{background:linear-gradient(135deg,var(--accent-dark),var(--dm))}
-.cp-ic{background:linear-gradient(135deg,#fbbf24,var(--accent));box-shadow:0 5px 0 var(--accent-dark)}
-.btn.ghost,.soc{background:#fff;--d:var(--sh);border-color:var(--line2);color:var(--text)}
-.chip{background:#fff;color:var(--text);border-color:var(--line);box-shadow:0 8px 24px rgba(20,20,30,.12)}
-nav{background:rgba(var(--bgr),.86);border-bottom-color:rgba(0,0,0,.07)}
-@media (min-width:1281px){nav.scrolled .nav-in{background:rgba(255,255,255,.86);border-color:rgba(0,0,0,.08);box-shadow:0 14px 44px rgba(20,20,30,.12)}}
-.grad{background:linear-gradient(90deg,var(--accent-text),var(--accent) 50%,var(--accent2-text));-webkit-background-clip:text;background-clip:text;color:transparent}
-.pill{background:#fff;border-color:rgba(var(--ar),.45);color:var(--accent-text);box-shadow:0 4px 14px rgba(20,20,30,.06)}
-.role b,.spec-list b,.cert-intro b,.cert .learn b{color:var(--text)}
-.links a{color:#454b5a}
-.links a.active{color:var(--accent-text);background:rgba(var(--ar),.12)}
-.tags span{color:#3e4452}
-.eyebrow,.spec-title{color:var(--accent-text)}
-.hero p,.head p{color:#3f4553}
+/* ---------- light palettes (Cream, Mint, Blush): things that were written for a dark page; the Old theme skips them ---------- */
+html:not([data-t="old"]) .hero{background:none}
+html:not([data-t="old"]) .alt{background:rgba(255,255,255,.55)}
+html:not([data-t="old"]) .g1{background:linear-gradient(135deg,var(--accent-dark),var(--accent))}
+html:not([data-t="old"]) .g2{background:linear-gradient(135deg,var(--accent2-dark),var(--accent2))}
+html:not([data-t="old"]) .g3{background:linear-gradient(135deg,#f59e0b,var(--accent))}
+html:not([data-t="old"]) .g4{background:linear-gradient(135deg,var(--accent2-dark),var(--accent))}
+html:not([data-t="old"]) .g5{background:linear-gradient(135deg,var(--accent-dark),var(--accent2))}
+html:not([data-t="old"]) .demo-media{background:linear-gradient(135deg,var(--accent-dark),var(--dm))}
+html:not([data-t="old"]) .cp-ic{background:linear-gradient(135deg,#fbbf24,var(--accent));box-shadow:0 5px 0 var(--accent-dark)}
+html:not([data-t="old"]) .btn.ghost,html:not([data-t="old"]) .soc{background:#fff;--d:var(--sh);border-color:var(--line2);color:var(--text)}
+html:not([data-t="old"]) .chip{background:#fff;color:var(--text);border-color:var(--line);box-shadow:0 8px 24px rgba(20,20,30,.12)}
+html:not([data-t="old"]) nav{background:rgba(var(--bgr),.86);border-bottom-color:rgba(0,0,0,.07)}
+@media (min-width:1281px){html:not([data-t="old"]) nav.scrolled .nav-in{background:rgba(255,255,255,.86);border-color:rgba(0,0,0,.08);box-shadow:0 14px 44px rgba(20,20,30,.12)}}
+html:not([data-t="old"]) .grad{background:linear-gradient(90deg,var(--accent-text),var(--accent) 50%,var(--accent2-text));-webkit-background-clip:text;background-clip:text;color:transparent}
+html:not([data-t="old"]) .pill{background:#fff;border-color:rgba(var(--ar),.45);color:var(--accent-text);box-shadow:0 4px 14px rgba(20,20,30,.06)}
+html:not([data-t="old"]) .role b,html:not([data-t="old"]) .spec-list b,html:not([data-t="old"]) .cert-intro b,html:not([data-t="old"]) .cert .learn b{color:var(--text)}
+html:not([data-t="old"]) .links a{color:#454b5a}
+html:not([data-t="old"]) .links a.active{color:var(--accent-text);background:rgba(var(--ar),.12)}
+html:not([data-t="old"]) .tags span{color:#3e4452}
+html:not([data-t="old"]) .eyebrow,html:not([data-t="old"]) .spec-title{color:var(--accent-text)}
+html:not([data-t="old"]) .hero p,html:not([data-t="old"]) .head p{color:#3f4553}
 
 /* ---------- animated page background (fixed behind everything) ---------- */
 .bgfx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
