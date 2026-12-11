@@ -313,13 +313,13 @@ content:
         label: "Gold style (for awards)"
         type: boolean
       - name: group
-        label: "Show on the Hackathons page"
+        label: "Show on a separate page"
         type: select
         options:
-          values: ["hackathon"]
-        description: "Pick hackathon to list this entry on the Hackathons and fests page. Leave empty for the normal page."
+          values: ["hackathon", "volunteer"]
+        description: "hackathon = Hackathons and fests page, volunteer = Volunteering page. Leave empty to keep the entry on its own page."
       - name: sort
-        label: "Order on the Hackathons page"
+        label: "Order on that page"
         description: "Year and month, for example 2026-12. Newest first."
       - name: points
         label: "Bullet points"
@@ -384,13 +384,13 @@ content:
         label: "Gold style (for awards)"
         type: boolean
       - name: group
-        label: "Show on the Hackathons page"
+        label: "Show on a separate page"
         type: select
         options:
-          values: ["hackathon"]
-        description: "Pick hackathon to list this entry on the Hackathons and fests page. Leave empty for the normal page."
+          values: ["hackathon", "volunteer"]
+        description: "hackathon = Hackathons and fests page, volunteer = Volunteering page. Leave empty to keep the entry on its own page."
       - name: sort
-        label: "Order on the Hackathons page"
+        label: "Order on that page"
         description: "Year and month, for example 2026-12. Newest first."
       - name: points
         label: "Bullet points"

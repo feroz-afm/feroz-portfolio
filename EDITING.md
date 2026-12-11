@@ -42,7 +42,7 @@ Notun entry list-er niche jora hoy. Order bodlate entry-ta drag kore ghorao.
 
 Upore menu-te 3 ta dropdown ache: **AI** (ML, Deep Learning, Computer Vision, LLMs & Agents), **Projects** (Projects, Hackathons & Fests, Leadership) ar **Learning** (Kaggle, Certificates, Education). Achievements ar Contact alada.
 
-- Kono entry **Hackathons & Fests** page-e dekhate chaile Leadership ba Achievements-er oi entry-te **Show on the Hackathons page** theke `hackathon` dao, ar **Order** e shal-mash dao (jemon `2026-12`, notun age).
+- Kono entry **Hackathons & Fests** ba **Volunteering** page-e dekhate chaile Leadership ba Achievements-er oi entry-te **Show on a separate page** theke `hackathon` ba `volunteer` dao, ar **Order** e shal-mash dao (jemon `2026-12`, notun age).
 - Menu-r lekha bodlate ba notun item dite `index.html`-er `<nav>` block-e `<li class="dd">` er bhitore dekho. Dropdown-er code `src/nav.ts` (TypeScript), compile hoye `nav.js` hoy.
 
 ## Site-er rong (Cream, Mint, Blush, Old)
