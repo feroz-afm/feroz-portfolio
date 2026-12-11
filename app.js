@@ -22,7 +22,9 @@ function renderTimeline(el,items){
 }
 renderTimeline(document.getElementById('tl-education'),EDUCATION);
 renderTimeline(document.getElementById('tl-leadership'),LEADERSHIP);
-renderTimeline(document.getElementById('tl-achievements'),ACHIEVEMENTS);
+const isHack=x=>x.group==='hackathon';
+renderTimeline(document.getElementById('tl-achievements'),ACHIEVEMENTS.filter(x=>!isHack(x)));
+renderTimeline(document.getElementById('tl-hackathons'),[...ACHIEVEMENTS,...LEADERSHIP].filter(isHack).sort((a,b)=>String(b.sort||'').localeCompare(String(a.sort||''))));
 function renderAbout(a){
   const {esc,rich}=SITE,q=s=>document.querySelector(s);
   q('#about-heading').textContent=a.heading;
@@ -167,12 +169,13 @@ const onScrollFx=()=>{navEl.classList.toggle('scrolled',scrollY>40);};
 addEventListener('scroll',onScrollFx,{passive:true});onScrollFx();
 
 /* ---------- pages: Home + one page per button ---------- */
-const PAGES=['home','ml','dl','cv','projects','kaggle','certificates','achievements','leadership','education','contact'];
+const PAGES=['home','ml','dl','cv','llm','projects','hackathons','kaggle','certificates','achievements','leadership','education','contact'];
 const ALIAS={about:'home',skills:'home',research:'home',demos:'projects',certifications:'certificates'};
-const TITLES={home:'Md Feroz Ahmed · AI/ML and Computer Vision',ml:'Machine Learning',dl:'Deep Learning',cv:'Computer Vision',projects:'Projects',kaggle:'Kaggle',certificates:'Certificates',achievements:'Achievements',leadership:'Leadership',education:'Education',contact:'Contact'};
+const TITLES={home:'Md Feroz Ahmed · AI/ML and Computer Vision',ml:'Machine Learning',dl:'Deep Learning',cv:'Computer Vision',llm:'LLMs and Agents',projects:'Projects',hackathons:'Hackathons and Fests',kaggle:'Kaggle',certificates:'Certificates',achievements:'Achievements',leadership:'Leadership',education:'Education',contact:'Contact'};
 const TOPICS={
   ml:{icon:'fa-solid fa-chart-pie',eb:'Machine Learning',h:'Machine learning, end to end',p:'Regression, classification, feature engineering, evaluation and Kaggle practice, backed by the Stanford and DeepLearning.AI specialization.',f:'ml',act:[['#kaggle','fa-brands fa-kaggle','Kaggle notebooks'],['#certificates','fa-solid fa-certificate','All certificates']]},
   dl:{icon:'fa-solid fa-brain',eb:'Deep Learning',h:'Neural networks that ship',p:'CNNs, transfer learning, Transformers and detectors trained in PyTorch and TensorFlow.',f:'dl',act:[['#projects','fa-solid fa-laptop-code','All projects'],['#kaggle','fa-brands fa-kaggle','Kaggle notebooks']]},
+  llm:{icon:'fa-solid fa-robot',eb:'LLMs and Agents',h:'Language models that do real work',p:'Tool-using assistants, structured output and rule compilers built on Gemini, LangChain and Hugging Face.',f:'agent',act:[['#projects','fa-solid fa-laptop-code','All projects'],['#hackathons','fa-solid fa-code','Hackathons']]},
   cv:{icon:'fa-solid fa-eye',eb:'Computer Vision',h:'Teaching machines to see',p:'Detection, tracking, face recognition and OCR, from a trained model to a working app.',f:'cv',act:[['#demos','fa-solid fa-circle-play','Watch demos'],['#projects','fa-solid fa-laptop-code','All projects']]}
 };
 const pgEls=[...document.querySelectorAll('.pg')];
@@ -208,6 +211,7 @@ function show(page){
   if(TOPICS[page])buildTopic(page);
   pgEls.forEach(el=>{const on=el.dataset.pages.split(' ').includes(page);el.classList.toggle('off',!on);el.classList.remove('enter');if(on){void el.offsetWidth;el.classList.add('enter');}});
   navLinks.forEach(a=>a.classList.toggle('active',a.dataset.p===page));
+  document.querySelectorAll('.dd').forEach(d=>d.classList.toggle('has-active',!!d.querySelector('a.active')));
   document.title=page==='home'?TITLES.home:TITLES[page]+' · Md Feroz Ahmed';
 }
 function route(){
