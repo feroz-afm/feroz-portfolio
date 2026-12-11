@@ -517,6 +517,32 @@ section.seen::before{transform:scaleX(1)}
   .head h2::after{width:64px;transition:none}
 }
 
+/* ---------- menu dropdowns (AI, Projects, Learning) ---------- */
+.dd{position:relative}
+.dd-btn{display:flex;align-items:center;gap:7px;white-space:nowrap;padding:8px 10px;border-radius:10px;border:0;background:none;color:var(--muted);font:500 .86rem Inter,system-ui,sans-serif;cursor:pointer;transition:color .2s,background .2s}
+.dd-btn i{font-size:.62rem;transition:transform .2s}
+.dd-btn:hover,.dd.open .dd-btn{color:var(--text);background:rgba(var(--ar),.07)}
+.dd.open .dd-btn i{transform:rotate(180deg)}
+.dd.has-active .dd-btn{color:var(--accent-text);background:rgba(var(--ar),.12)}
+.dd-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.dd-menu{display:none;position:absolute;top:100%;left:0;min-width:280px;margin-top:8px;padding:10px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px var(--sh2)}
+.dd-menu::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
+.dd.open .dd-menu{display:block;animation:ddIn .18s ease both}
+@keyframes ddIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+html .links .dd-menu a{display:block;padding:11px 14px;border-radius:12px;color:var(--text);white-space:normal}
+html .links .dd-menu a b{display:block;font:600 .98rem/1.2 "Space Grotesk",Inter,sans-serif}
+html .links .dd-menu a small{display:block;margin-top:3px;color:var(--muted);font-size:.8rem;font-weight:400}
+html .links .dd-menu a:hover{background:rgba(var(--ar),.09)}
+html .links .dd-menu a.active{background:rgba(var(--ar),.14);color:var(--accent-text)}
+@media (min-width:1281px) and (hover:hover){.dd:hover .dd-menu{display:block}.dd:hover .dd-btn{color:var(--text);background:rgba(var(--ar),.07)}.dd:hover .dd-btn i{transform:rotate(180deg)}}
+@media (max-width:1280px){
+  .links{max-height:calc(100vh - 72px);overflow-y:auto}
+  .dd-btn{width:100%;justify-content:space-between;padding:12px 10px;font-size:.95rem}
+  .dd-menu{position:static;min-width:0;margin:0 0 6px 10px;padding:4px 0 4px 10px;border:0;border-left:2px solid var(--line);border-radius:0;box-shadow:none;background:none}
+  .dd-menu::before{display:none}
+}
+@media (prefers-reduced-motion:reduce){.dd.open .dd-menu{animation:none}}
+
 /* ---------- colour switcher (Cream, Mint, Blush, Old): four small dots ---------- */
 .tsw{position:fixed;right:14px;bottom:14px;z-index:90;display:flex;align-items:center;gap:7px;padding:7px 9px;border-radius:999px;background:rgba(var(--bgr),.7);border:1px solid var(--line2);box-shadow:0 4px 14px var(--sh2);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:.82;transition:opacity .2s}
 .tsw:hover,.tsw:focus-within{opacity:1}
