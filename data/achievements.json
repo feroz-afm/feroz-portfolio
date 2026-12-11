@@ -196,7 +196,27 @@
         "alt": "Team Epoch Zero, Night Watch, Byte City AI Hackathon, RUET CSE Fest 2K27"
       }
     ],
-    "buttons": []
+    "buttons": [
+      {
+        "label": "Live service",
+        "icon": "fa-solid fa-globe",
+        "style": "",
+        "url": "https://nightwatch-fraud-engine.onrender.com"
+      },
+      {
+        "label": "GitHub",
+        "icon": "fa-brands fa-github",
+        "style": "ghost",
+        "url": "https://github.com/feroz-afm/nightwatch-fraud-engine"
+      },
+      {
+        "label": "View team card",
+        "icon": "fa-solid fa-users",
+        "style": "violet",
+        "image": "img/nightwatch-team.jpg",
+        "alt": "Team Epoch Zero, Night Watch, Byte City AI Hackathon, RUET CSE Fest 2K27"
+      }
+    ]
   },
   {
     "award": false,
