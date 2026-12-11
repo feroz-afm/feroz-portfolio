@@ -189,7 +189,13 @@
     "title": "Team Leader, Byte City AI Hackathon, RUET CSE Fest 2K27",
     "text": "Led **Team Epoch Zero** in Mission 01 (online preliminary) and built **Night Watch**, a real-time fraud rule engine for Byte City Bank that compiles the risk desk's English rules into exact rules with an LLM.",
     "points": [],
-    "photos": [],
+    "photos": [
+      {
+        "image": "img/nightwatch-team.jpg",
+        "thumb": "img/nightwatch-team-thumb.jpg",
+        "alt": "Team Epoch Zero, Night Watch, Byte City AI Hackathon, RUET CSE Fest 2K27"
+      }
+    ],
     "buttons": []
   },
   {
